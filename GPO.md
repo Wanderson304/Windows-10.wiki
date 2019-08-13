@@ -1,0 +1,1 @@
+**GPO Politica de grupo do Winodws**
