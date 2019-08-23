@@ -1,4 +1,4 @@
-**Solução de problemas Geral**
+**Solução de problemas**
 
-[Solucionar problemas de clientes do Windows 10](https://docs.microsoft.com/pt-br/windows/client-management/windows-10-support-solutions)<br>
+[Solucionar problemas de clientes do Windows 10 - Geral](https://docs.microsoft.com/pt-br/windows/client-management/windows-10-support-solutions)<br>
 
