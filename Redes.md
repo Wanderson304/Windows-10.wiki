@@ -2,8 +2,8 @@
 
 Redefinir configurações de redes.
 
-ipconfig /release  [Enter] <br>
-ipconfig /renew  [Enter] <br>
+ipconfig /release   <br>
+ipconfig /renew   <br>
 ipconfig /flushdns <br>
 Netsh winsock reset   <br>
 net localgroup administradores localservice /add   <br>
