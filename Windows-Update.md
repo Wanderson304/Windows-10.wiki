@@ -7,4 +7,4 @@ Executar os comandos abaixo via CMD <br>
 
 sc config wuauserv start= auto <br>
 sc config bits start= auto <br>
-sc config DcomLaunch start =auto <br>
+sc config DcomLaunch start = auto <br>
