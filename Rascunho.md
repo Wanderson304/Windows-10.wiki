@@ -1,13 +1,14 @@
 
-Senha visual studio: 
-Burled43~ <br>
-Site: https://my.visualstudio.com
+Acesso visual studio <br>
+
+User: tpr_san_josi@tpr.support.microsoft.com <br>
+Senha: Burled43~ <br>
+Site: https://my.visualstudio.com <br>
 
 Jangada do conhecimento:
 
-User: tpr_san_josi / RDFE@12345677C <br>
-Dominio: @tpr.support.microsoft.com <br>
+User: RDFE@12345677C <br>
 Site: http://jangadadoconhecimento.com.br/ <br>
 
-Obs: Criar artigos sobre ativação e recuperação do Windows 10
+Obs: Criar artigos sobre ativação e recuperação do Windows 10 <br>
 
