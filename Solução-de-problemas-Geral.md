@@ -56,3 +56,10 @@ https://support.microsoft.com/en-us/kb/2622803/pt-br
 
 Falha no logon do Serviço de Perfil de Usuário
 https://support.microsoft.com/en-us/kb/947215/pt-br
+
+Erros de perfil
+
+"Falha de logo do serviço de perfil de usuario, não é possivel carregar o perfil do Usuario"
+https://support.microsoft.com/en-us/kb/947215/pt-br
+
+
