@@ -7,3 +7,5 @@
 
 [Thewindowsclub - Ajuda e configurações](https://www.thewindowsclub.com/backup-restore-bcd-windows)<br>
 
+[Community Business](https://community.office365.com/pt-br/) <br>
+
