@@ -292,5 +292,128 @@ menu de 3LikeCommentOpen
 
 ===============================================
 
+Issus - Atualização Windows 10 Build 1511
+
+Não instala 
+
+http://answers.microsoft.com/pt-br/windows/forum/windows_10-windows_install/problemas-na-atualiza%C3%A7%C3%A3o-1511-kb3120677/e997abde-550e-4ed3-a4de-d5eb7238776b?auth=1
+
+Travamento na atualização:
+
+http://answers.microsoft.com/pt-br/windows/forum/windows_10-windows_install/erro-ao-atualizar-o-windows-10-pro-64-bits-para-a/7c2bf177-a78c-4b29-af7e-f76b05bcee09?auth=1
+
+Auto - Escalação : Falta / arquivos perdidos após a atualização para Windows 10 Construir 1511
+http://windows.microsoft.com/pt-br/windows-10/find-lost-files-after-the-update-to-windows-10
+
+by No presence informationJimmy Gonzales at 2:34 PM
+
+
+
+
+
+1/6 Update: Auto-Escalate to Tier 3 enabled         
+
+Please escalate all data loss cases to T3 once you have completed the following steps to collect log information and Machine ID
+
+Log Collection
+
+We want to collect log files from these locations.
+
+◦C:\$windows.~BT\Sources\Panther\*.*
+◦C:\$windows.~ws\sources\panther\*.*
+◦C:\Windows\Panther\*.*
+
+*Miglog.xml is a required log file we need that is located in the Panther folder
+
+We also need MSinfo32.
+1.Run MSinfo32.exe
+2.File and then Save
+3.Save on desktop
+4.Upload log file with the MSDT Custom Data Collector: 
+
+
+You can find it under Consumer Windows / Data Collection. When you run it you must click Yes to choose files to send. Browse to desktop and select Log file. Once that is added, complete the MSDT upload. 
+
+Machine ID
+◦From an elevated command prompt, type: reg query HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\SQMClient /v MachineId > %userprofile%\desktop\MachineID.txt 
+
+
+
+ 
+**Updated public facing content CLICK HERE** 
+
+The below steps have successfully resolved issues with missing data post Windows 10 1151 upgrade. These steps are provided in order of effectiveness so please start at the top of the list. 
+
+Thanks to the TS team at CVG Mega Mall for helping to put this together.
+
+1. Check if customer has been signed in with a temporary profile. 
+◦How to identify if you are signed in with a temporary profile:  
+◾Go to Action center on your desktop & see this notice
+
+clip_image001
+◾Go to Settings --> Sync my settings.   See message in red "You are logged in with a temporary profile"
+
+clip_image002
+◦restart machine/sign in with different profile.    
+
+**NOTE:  backup any data created/saved while logged into the temporary profile as it will be deleted when you sign out.  
+
+
+ 
+2.  Check for the files using Cortana Search or File Explorer
+
+· Make sure to unhide all files and folders before searching: Show hidden files
+
+· Use Boolean filters: Tips for finding files
+
+· Use wildcard: Example, *.doc, *.mp3, *.jpg 
+
+3. Check the files on other locations
+
+· Check the files in Windows.Old/User folder ( Go to C:\Windows.old and C:\User.  (ensure sign in as an administrator))
+
+· Check the files in AppData and Temp folders (Windows + R and type %appdata% and %temp%)
+
+· Check the files in OneDrive folders, make sure PC is connected to the Internet
+
+· Check the files in other drive if available (D:, E:)
+
+· Check the files in Recycle Bin 
+
+4. Run Search and Indexing troubleshooter to diagnose and fix common problems with search and indexing and then try to search the files again
+
+· Link: Search and Indexing troubleshooter 
+
+5. Increase the Virtual Memory and restart PC
+
+· Go to Control Panel > System > Advanced System Settings > Advanced tab > Performance > Settings… > Advanced > Virtual memory > Change
+
+· Uncheck the box “Automatically manage paging file size for all drives”.
+
+· Under Drive column, click the required drive that has the paging file you want to alter.
+
+· Click on the Custom size radio button
+
+· Initial size: Copy the Recommended 
+
+· Maximum size: Use the formula: 1024 x PC’s current RAM x 2
+
+o Example: If customer has 4 GB RAM, the formula is
+
+1024 x 4 GB RAM x 2 = 8192
+
+· Click Set and then click OK
+
+· Restart PC
+
+· If the files are recovered, try to undo the changes and restart PC.
+
+· Link: Change the size of virtual memory
+
+6. Restore files from backup and previous version
+
+· Link: Recover lost or deleted files
+
+· Create a file with original lost file name: Make exactly the same file using the same name of lost file. Click on “Properties”, select “Previous Version” and choose the right file version to restore. It is necessary to remember all the names of the files that have been lost. This will not allow you to restore media files like audio or videos. But if you want to restore the file in document format then you can easily restore them.
 
 
