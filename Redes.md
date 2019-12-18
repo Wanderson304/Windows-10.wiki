@@ -22,3 +22,5 @@ netsh int teredo reset all   <br>
 Netsh int ip reset   <br>
 Netsh winsock reset  <br>
 
+[Comandos de reset](https://answers.microsoft.com/pt-br/insider/forum/insider_wintp-insider_update/build-10240-windows-update-n%C3%A3o-conecta-a/8131cad7-7046-4975-aeb4-9fb0e5349cdf)  <br>
+
