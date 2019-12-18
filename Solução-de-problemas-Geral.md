@@ -44,3 +44,10 @@ bcdedit /deletevalue {default} truncatememory
 Página de solução de problemas Dell
 http://www.dell.com/support/incidents-online/br/pt/brbsdt1/ContactUs/ServiceTag/60XDKZ1
 
+Opções de restauração proprietaria (Ferramentas)
+
+http://www.dell.com/support/article/us/en/19/SLN130027/pt
+
+[Dell Suporte Assistem](https://www.dell.com/support/contents/br/pt/brbsdt1/article/product-support/self-support-knowledgebase/software-and-downloads/supportassist) <br>
+
+
