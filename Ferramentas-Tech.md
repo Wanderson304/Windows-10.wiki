@@ -49,4 +49,8 @@ del /q /f /s C:\Windows\Prefetch
 
 Criar midia do WIndows no Mac.
 
+Microsoft Office - Ferramentas de reparo <br>
+Microsoft Office Configuration Analyzer Tool 2.2 <br>
+https://www.microsoft.com/en-us/download/details.aspx?id=36852 <br>
+
 
