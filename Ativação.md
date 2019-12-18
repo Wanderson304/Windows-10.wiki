@@ -54,3 +54,37 @@ Windows 10
 
 Erros ativação:
 https://support.lenovo.com/bd/en/documents/ht103749
+
+Ativação
+
+Erros de ativação
+http://windows.microsoft.com/pt-br/windows-8/activation-errors
+
+Erros de ativação 2
+https://support.microsoft.com/pt-br/kb/938450
+
+Erro  0xC004F074 - http://www.yac.mx/pt/pc-tech-tips/windows-8/how-to-fix-activation-error-0xc004f0740-in-windows-8.html
+
+Perguntas sobre ativação
+https://support.microsoft.com/pt-br/kb/950929
+
+Código de Erro 8007000D "Está copia não é original"
+https://support.microsoft.com/pt-br/kb/2230957 
+
+Erro: 0xC004F074
+
+http://www.yac.mx/pt/pc-tech-tips/windows-8/how-to-fix-activation-error-0xc004f0740-in-windows-8.html
+
+Opções de ativação Windows 10
+https://support.microsoft.com/pt-br/help/20527/windows-10-activation-troubleshooter
+
+Ferramenta para coletar chave do Windows 
+https://gallery.technet.microsoft.com/Coletar-chave-do-Windows-7-f8efaa74
+
+Tabela para saber o tipo de licença do Windows 
+https://support.microsoft.com/pt-br/help/12440/windows-10-activation
+
+Comando para alterar a chave do WIndows 10 Enteprise para Windows 10 home ou vice versa
+Changepk.exe /productkey xxxxx-xxxxx-xxxxx-xxxxx-xxxxx
+
+
