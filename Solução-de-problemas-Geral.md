@@ -62,4 +62,6 @@ Erros de perfil
 "Falha de logo do serviço de perfil de usuario, não é possivel carregar o perfil do Usuario"
 https://support.microsoft.com/en-us/kb/947215/pt-br
 
+Correções de noboot
+http://www.dell.com/support/article/us/en/19/SLN288966/EN
 
