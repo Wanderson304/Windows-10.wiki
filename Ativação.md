@@ -87,4 +87,7 @@ https://support.microsoft.com/pt-br/help/12440/windows-10-activation
 Comando para alterar a chave do WIndows 10 Enteprise para Windows 10 home ou vice versa
 Changepk.exe /productkey xxxxx-xxxxx-xxxxx-xxxxx-xxxxx
 
+Saber chave do Windows
+https://answers.microsoft.com/pt-br/windows/forum/windows_10-windows_install/como-descobrir-a-chave-de-ativa%c3%a7%c3%a3o-do/2000e08d-649a-4811-a969-61acbfb483a3?tm=1515253063849
+
 
