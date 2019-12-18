@@ -49,3 +49,8 @@ http://www.thewindowsclub.com/find-windows-product-key
 
 Remover chave do Windows - SLMGR
 http://www.andersonpatricio.org/desinstalando-chave-de-ativacao-windows/
+
+Windows 10
+
+Erros ativação:
+https://support.lenovo.com/bd/en/documents/ht103749
