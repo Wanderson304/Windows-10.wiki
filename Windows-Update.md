@@ -236,5 +236,61 @@ http://www.techtudo.com.br/dicas-e-tutoriais/noticia/2015/10/como-desativar-o-wi
 Baixar Windows Update Offi-line
 http://www.wsusoffline.net/
 
+Issues - Atualizar Windows 10
+KB3068431
+https://vkbexternal.partners.extranet.microsoft.com/VKBWebService/ViewContent.aspx?scid=KB;EN-US;3068431 
+
+Erro 80070422, 80244019 ou 8DDD0018 do Windows Update
+http://windows.microsoft.com/pt-br/windows-live/essentials-error-0x80070643-or-0x800706d9-enable-windows-firewall
+
+Vários problemas
+https://sway.com/NesOP6uv8RrKRjfS
+
+Tela presta após tenta ataulizar. (Muito bom Shift + 11)
+http://answers.microsoft.com/pt-br/windows/forum/windows_10-windows_install/tela-preta-ap%C3%B3s-atualiza%C3%A7%C3%A3o-do/e16ba507-08b0-4e2d-ac9e-a6534766a62a
+
+Menu iniciar não funciona 
+
+http://answers.microsoft.com/pt-br/windows/forum/windows_10-start/meu-menu-iniciar-do-windows-10-n%c3%a3o-abre/03f22922-8d3b-47dd-a53c-8ade8ebbd2d8
+
+
+DRIVER_IRQL_NOT_LESS_OR_EQUAL 
+http://www.solvusoft.com/pt-br/errors/erros-de-tela-azul/microsoft-corporation/windows-operating-system/bug-check-0xd1-driver-irql-not-less-or-equal/
+
+
+http://answers.microsoft.com/pt-br/windows/forum/windows_10-networking/protocolo-de-rede-ausente/e2194b71-34cd-4abf-90ac-75af4a03b159
+
+Conexão com a internet - Varias soluções  - Dell
+http://www.dell.com/support/article/us/en/19/SLN209336/PT
+
+
+Dados perdidos após a atualizaão: Seguir os passos:
+
+
+
+
+instruções especiais de manuseio de caso:
+
+Se você é encontrar um incidente onde o cliente descrever os sintomas de uma perda de dados após uma atualização para o Windows 10, e que já confirmou que não é devido a um perfil temporário, por favor, execute o seguinte manifesto MSDT antes de começar qualquer tipo de solução de problemas:
+1.Go https://supportdiagnostics.partners.extranet.microsoft.com/ para o catálogo do manifesto MSDT
+2.Localize personalizado Coletor de Dados em "Windows Consumidor / Coleta de Dados"
+imagem
+
+3.Generate uma chave de acesso para que você possa obter o cliente para executar o script
+4. Quando o cliente executa o manifesto, certifique-se de pedir ao cliente para alternar a caixa de seleção ao lado de "Windows 10 desaparecidos / arquivos perdidos Coleção" (como mostrado abaixo)
+5.Continue na solução de problemas como sugerido no post anterior.
+
+ 
+
+
+clip_image002
+
+
+por nenhuma presença informationKim Nhac Le às 09h55 no processo de manipulação especiais, Anúncio: Processo e Política de Mudança, LOB: TS, LOB: L & R, Idioma: APGC, Idioma: EMEA, Idioma: Inglês Global, Idioma: Português Global, Língua : global de Espanhol, Língua japonesa, coleta de log, o Windows
+
+menu de 3LikeCommentOpen
+
+===============================================
+
 
 
