@@ -2,3 +2,43 @@
 
 [Solucionar problemas de clientes do Windows 10 - Geral](https://docs.microsoft.com/pt-br/windows/client-management/windows-10-support-solutions)<br>
 
+Windows 10 - Tela Azul
+
+•Restaurar o Sistema a uma data anterior: •Clique em Soluções de Problemas > Opções Avançadas > Restauração do Sistema, escolha uma data e prossiga com os passos de restauração.
+
+
+
+•Corrigir erros na inicialização: •Clique em Soluções de Problemas > Opções Avançadas > Reparo de Inicialização.
+
+
+
+•Voltando para versão anterior: •Clique em Soluções de Problemas > Opções Avançadas > Voltar para versão anterior. (Essa opção estará disponível em até 10 dias após atualização).
+
+
+
+•Acessar o Sistema em Modo Seguro (Modo Diagnóstico): • Clique em Soluções de Problemas > Opções de Avançadas > Configurações de Inicialização > clique em Reiniciar > pressione a tecla 5 ou F5 para acessar o Modo seguro com Rede.
+
+
+
+•Refazendo o arquivos de inicialização do Windows 10: • Clique em Soluções de Problemas > Opções de Avançadas > Prompt de Comando> entre com a sua Conta e digite os comandos: •CHKDSK /R /F X: [Enter]
+•Bootrec /Scanos [Enter]
+•Bootrec /Rebuildbcd [Enter]
+•Bootrec /Fixmbr [Enter]
+•Bootrec /Fixboot [Enter]
+
+
+Reparação e Correção Super Avançada do Windows 10 – Usando a Mídia de Instalação
+https://sayrodigital.com/windows/reparacao-e-correcao-super-avancada-do-windows-10-usando-a-midia-de-instalacao-do-windows/
+
+Erro BAD SYSTEM CONFIG INFO
+https://answers.microsoft.com/pt-br/windows/forum/all/erro-no-windows-10-tela-azul-bad-system-config/dc83b3e6-02cf-49e9-812a-9ea89343dc68?page=2
+
+Execute os dois comandos abaixo no CMD em modo ADM
+
+bcdedit /deletevalue {default} numproc
+bcdedit /deletevalue {default} truncatememory
+
+============================================================================================================================================
+
+
+
