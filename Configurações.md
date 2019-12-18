@@ -3,3 +3,23 @@
 
 
 [windowsafg](https://www.windowsafg.com/index.html) - Ferramenta para gerar scripts de instalação e configurações <br>
+
+Windows 10 - Configurações
+
+Desligamento inesperado do Windows após um erro
+
+Restaurar Windows 10﻿
+
+https://www.youtube.com/watch?v=V0hO_RgtIcw
+﻿
+http://www.techtudo.com.br/dicas-e-tutoriais/noticia/2015/08/como-restaurar-configuracoes-de-fabrica-do-windows-10.html﻿
+
+10 dicas para deixar o Windows 10 mais rápido
+
+http://www.softdownload.com.br/10-dicas-deixar-windows-10-rapido.html
+
+Windows 10 Excessão
+http://www.microsoft.com/pt-br/accessibility/windows10upgrade
+
+
+
