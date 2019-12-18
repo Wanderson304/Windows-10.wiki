@@ -51,3 +51,8 @@ http://www.dell.com/support/article/us/en/19/SLN130027/pt
 [Dell Suporte Assistem](https://www.dell.com/support/contents/br/pt/brbsdt1/article/product-support/self-support-knowledgebase/software-and-downloads/supportassist) <br>
 
 
+Bootmgr
+https://support.microsoft.com/en-us/kb/2622803/pt-br
+
+Falha no logon do Serviço de Perfil de Usuário
+https://support.microsoft.com/en-us/kb/947215/pt-br
