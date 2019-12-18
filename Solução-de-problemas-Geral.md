@@ -41,4 +41,6 @@ bcdedit /deletevalue {default} truncatememory
 ============================================================================================================================================
 
 
+Página de solução de problemas Dell
+http://www.dell.com/support/incidents-online/br/pt/brbsdt1/ContactUs/ServiceTag/60XDKZ1
 
