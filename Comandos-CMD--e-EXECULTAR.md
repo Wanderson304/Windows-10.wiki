@@ -1,0 +1,132 @@
+Comandos CMD  e EXECULTAR
+
+
+sOLUCIONAR PROBLEMAS DE ACESSAR IE na máquina
+
+escreva:
+
+tpb/login de rede
+senha
+
+
+-----------------------------------------------------
+PROXY NET 
+Endereço: 10.241.6.240
+Portas: 8080
+
+Endereço: 10.241.7.6
+
+Taskschd.msc  - Agendador de Tarefas
+
+iexplore.exe –extoff IE modo seguro
+
+
+ncpa.cpl - acessar propriedades de internet 
+DNS GOOGLE: 
+PREFERENCIAL - 8.8.8.8
+ALTERNATIVO - 8.8.4.4
+
+slmgr /rearm - limpar todos os registro de ativação. 
+
+dism online / limpeza-image / / restorehealth limpara imagem do WIndows
+
+(reparar Windows 8/8.1810) Dism
+https://msdn.microsoft.com/pt-br/library/hh824869.aspx 
+
+Dism /online /cleanup-image /restorehealth
+Dism /online /cleanup-image /scanhealth
+Dism /online /cleanup-image /checkhealth
+Sfc /scannow
+
+wsreset.exe (Execultar) reseta a loja
+
+Abrir power shell em modo avançado
+CTRL + SHIFT + ESC ao mesmo tempo. Clicar em arquivos, executar nova tarefa, escreva poweshell, marque a caixa executar em modo administardor. 
+
+Mais
+https://support.microsoft.com/pt-br/kb/192806
+
+===============================================
+
+Adicionar uma conta
+nete user nomedaconta /add
+
+Criar nova conta
+net localgroup administradores teste /add   (Usar no execultar) 
+
+
+Ativar uma conta via  CMD
+net user Administrador /Active:yes
+
+Desativar
+net user Administrador /Active:no
+
+
+Abra um prompt de comando de administrador
+
+criar conta
+
+net user jesus 123456 /add
+
+Adicionar ao administrador
+net localgroup jesus 123456  /add
+
+A descrição acima é a maneira mais rápida para criar uma conta de administrador (se você estiver em uma sessão de LMI com o cliente)
+
+========================================================
+
+Winver - ver copilação do Windows 
+systeminfo32 ou systeminfo  : ver dados do sistema e data de instalação
+
+===========================================================
+CMD - slmgr
+slmgr.vbs /ato  - ATIVAR wINDOWS 
+
+slmg /dlv (no CMD) (
+slmgr (enter) ver parametros do comando slmgr
+slmgr (escreva isso no proprit de comando para ver mais sintaxe)
+
+slmgr /xpr - saber se Windows está ativado permanetimente 
+
+Paginas não abrem
+ipconfig  /registerdns registra
+ipconfig /flushdns  limpas os caches de DNS
+
+
+RevelaR CHAVE OEM. Use no CMD EM MODO AVANÇADO OEM 
+wmic path softwareLicensingService get OA3xOriginalProductKey
+
+prefetch - Limpar arquivos de cache
+
+gpedit.msc - Editor de politica de grupo (MUito Bom)
+
+IE em modo seguro : iexplore.exe -extoff
+
+
+OFFICE 2016
+Escript de instalação de Buil 
+"C:\Program Files\Common Files\Microsoft shared\ClickToRun\officec2rclient.exe" /update user updatetoversion=16.0.6366.2062 (Após o sinal de igual colocamos a build a ser instalada.
+
+
+Reste de internet:
+https://answers.microsoft.com/pt-br/windows/forum/windows_vista-update/sobre-rede-de-acesso-no-meu-computador-diz-que/6130ccf4-518f-4379-b525-1b23388e69e6
+
+Execute os comandos descritos abaixo, pressionando Enter ao final de cada linha:
+
+ipconfig /release <Aperte Enter>
+
+ipconfig /renew <Aperte Enter>
+
+ipconfig /flushdns <Aperte Enter>
+
+ipconfig /registerdns <Aperte Enter>
+
+nbtstat -rr <Aperte Enter>
+
+netsh int ip reset all <Aperte Enter>
+
+netsh winsock reset <Aperte Enter>
+
+Varios comandos do executar:
+https://pplware.sapo.pt/truques-dicas/140-comandos-pelo-executar-do-windows/
+
