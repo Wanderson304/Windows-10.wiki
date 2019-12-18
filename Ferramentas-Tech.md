@@ -22,3 +22,31 @@ http://www.srcomputador.com.br/blog/2017/02/20/bateria-de-notebook/ <br>
 
 Download cleanmymac 2 <br>
 -- Remover Apps do Mac OS.
+
+WinDbg  - Ler MineDup (aixar na loja)
+
+https://www.piriform.com/products
+
+Central do suporte - Configurações de odem.
+https://sites.google.com/site/centraldosuporte/home
+
+Ferramenta para criar ISO autonomo CD/DVD Tool
+http://www.techtudo.com.br/dicas-e-tutoriais/noticia/2016/05/como-usar-o-windows-7-usbdvd-download-tool-no-seu-pc.html
+
+Emulador de IE
+https://msdn.microsoft.com/pt-br/library/dn255001%28v=vs.85%29.aspx?f=255&MSPPError=-2147217396
+
+Conversos de partição - MBR2GPT.EXE 
+https://docs.microsoft.com/pt-br/windows/deployment/mbr-to-gpt
+
+Limpara arquivos temporarios com a bat abaixo.
+
+Substitua os caminhos após o s
+
+del /q /f /s C:\Windows\Temp
+del /q /f /s C:\Users\[usuario atual]\AppData\Local\Temp
+del /q /f /s C:\Windows\Prefetch
+
+Criar midia do WIndows no Mac.
+
+
