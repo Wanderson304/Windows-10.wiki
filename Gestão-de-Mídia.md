@@ -21,3 +21,7 @@ http://www.google.com.br/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&ved=0ahUKEwj7h
 
 Descobrir a edição do Windows antes de instala-lo
 https://winaero.com/blog/how-to-see-which-build-and-edition-of-windows-10-the-iso-file-contains/
+
+**Artigos**
+
+[Personalize o disco do Windows com o MSMG Toolkit](https://www.softdownload.com.br/crie-disco-instalacao-personalizado-windows-msmg-toolkit.html) <br>
