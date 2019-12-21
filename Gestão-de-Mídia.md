@@ -24,4 +24,6 @@ https://winaero.com/blog/how-to-see-which-build-and-edition-of-windows-10-the-is
 
 **Artigos**
 
-[Personalize o disco do Windows com o MSMG Toolkit](https://www.softdownload.com.br/crie-disco-instalacao-personalizado-windows-msmg-toolkit.html) <br>
+1 - [Personalize o disco do Windows com o MSMG Toolkit](https://www.softdownload.com.br/crie-disco-instalacao-personalizado-windows-msmg-toolkit.html) <br>
+2 - [Como criar o Windows PE (WinPE) a partir do Windows 10](https://www.profissionaisti.com.br/2016/12/criando-windows-pe-do-windows-10/) <br>
+3 - [Adicionando aplicativos ao Windows PE (Preinstallation Environment)](https://www.profissionaisti.com.br/2014/01/adicionando-aplicativos-ao-windows-pe-preinstallation-environment/) <br>
