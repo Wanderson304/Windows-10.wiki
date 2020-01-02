@@ -15,6 +15,58 @@ Solicitação crachá: 356325
 
 https://www.cvv.org.br/
 
+=========================
+
+
+Olá! 
+
+Quem nunca pegou um atalho para chegar mais rápido a um determinado destino? Pois é hoje temos a possibilidade de orienta nossos clientes a acessar uma determina página sem precisar realizar um logo caminho.
+Em algumas situações, em meu dia a dia de suporte, as vezes tenho que orientar o cliente a acessar a página de pesquisa do navegador, depois digitar uma tag de pesquisa, depois orienta-lo a clicar em determinado link.... Tudo isso exige esforça e em determinado momento pode provocar Stress para ambas as partes. 
+Para facilitar seu dia (Técnicos, Analistas, Atendentes e todos do clã de suporte) criei aqui alguns links abreviados para determinadas páginas. Os links estão separados por tópicos.
+
+Com os links abaixo um atendimento que leva 15 minutos pode levar apenas 5 minutos.
+Lembrando que a tática aqui é que você não precisa ditar ou enviar um longo link ao cliente, basta ditar o link encurtado indo direto ao ponto. Com o tempo vamos adicionando mais links. 
+
+Do lado esquerdo é o nome do serviço. Do lado direito é o link abreviado
+
+Download do Windows 
+Download do Windows 7   - cutt.ly/win7
+Download do Windows 8.1 - cutt.ly/win81
+Download do Windows 10 - cutt.ly/wins10
+Download e resgate do Office 
+Resgatar Office 365 (Personal e Home) - cutt.ly/ost
+Resgatar Office 365 (Personal e Home) Redeem - cutt.ly/ore
+Resgatar Office 365 (Personal e Home) Comprado na Kalunga - cutt.ly/oka
+Gerenciar assinatura do Office 365 – cutt.ly/oma
+Baixar Office 2013, 2016 e 365 (Quando associados a uma conta Microsoft) – cutt.ly/oma
+Baixar Office 2010 – cutt.ly/do2010
+Suporte de produtos Microsoft
+Solicitar suporte do OneDrive. Resposta em até 48 -  cutt.ly/sponedrive
+Solicitar suporte do Skype (Chat) – cutt.ly/sposkype
+Solicitar suporte do Xbox (Chat ou ligação) – aka.ms/contatoxbox
+Comunidade Microsoft – cutt.ly/coms
+Treinamentos do Office 365 Gratuito - cutt.ly/toffice
+Suporte a conta Micrososft e Webmail (@msn, @hotmail @outlook)
+Formulário de suporte para problemas na caixa de entrada e outros problemas - cutt.ly/otinbox
+Formulário de suporte a conta bloqueada - cutt.ly/obloq
+Formulário de suporte a conta suspensa - cutt.ly/osusp
+Formulário de redefinição de senha da conta Microsoft - cutt.ly/areset
+Formulário de suporte e-mail na Blacklist – cutt.ly/blacklist
+Produtos e Filantropia
+Office Education (Realizar cadastro) – 
+Office Education (Login) –
+Software gratuítos para Ongs -  
+https://www.microsoft.com/pt-br/about/cidadania-corporativa/ongs/visao-geral.aspx
+
+
+
+
+
+
+
+
+
+
 
 
 
