@@ -62,7 +62,7 @@ https://www.microsoft.com/pt-br/about/cidadania-corporativa/ongs/visao-geral.asp
 
 
 
-lsp - links serviçoes e produtos
+lsp - links serviçoes e produtos - https://cutt.ly/lsp
 
 
 
