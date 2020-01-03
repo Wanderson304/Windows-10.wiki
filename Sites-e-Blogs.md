@@ -6,6 +6,7 @@
 )<br>
 
 [Thewindowsclub - Ajuda e configurações](https://www.thewindowsclub.com/backup-restore-bcd-windows)<br>
+[windows Team](https://www.windowsteam.com.br/categoria/dicas-sobre-produtos-e-servicos-microsoft/) <br>
 
 [Community Business](https://community.office365.com/pt-br/) <br>
 
