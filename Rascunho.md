@@ -68,7 +68,8 @@ lsp - links serviçoes e produtos - aka.ms/lsp1
 Uninove ava <br>
 Password00 <br>
 
-
+vaga Totvs: <br>
+https://www.google.com.br/search?source=hp&ei=dFQeXq6nC9ub5OUPlv6QgAE&q=vagas+analista+de+suporte+junior&oq=vaga+analista+de+ti+ju&gs_l=psy-ab.3.0.0i22i30.1573.5549..7422...0.0..0.134.2078.19j4......0....1..gws-wiz.....0..0j0i131j33i22i29i30.0g3e2AP5jGQ&ibp=htl;jobs&sa=X&ved=2ahUKEwjOjovlpITnAhV1H7kGHfJeANYQp4wCMAJ6BAgMEAE#htilrad=100.0&htivrt=jobs&fpstate=tldetail&htichips=date_posted:3days&htischips=date_posted;3days&htidocid=ON3ggLBIbOo0o2VUAAAAAA%3D%3D
 
 
 
