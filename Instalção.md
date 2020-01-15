@@ -32,3 +32,57 @@ https://www.techtudo.com.br/dicas-e-tutoriais/2019/03/como-criar-um-pen-drive-bo
 
 
 
+**Inplace mundando a edição:** <br>
+
+Exemplo de alteração para Windows 10 Home Single Language: <br>
+ 
+- Navegue até HKLM\Software\Microsoft\Windows NT\CurrentVersion; <br>
+- No painel ao lado direito da tela, encontre o valor ProductName, dê um duplo clique sobre o mesmo e altere os dados  <br>deste valor para Windows 10 Home Single Language; <br>
+- Encontre o valor EditionID, dê um duplo clique sobre o mesmo e altere os dados deste valor para CoreSingleLanguage; <br>
+ 
+OBS.: Em sistemas x64, siga também o passo abaixo: <br>
+ 
+- Navegue até HKLM\Software\Wow6432Node\Microsoft\Windows NT\CurrentVersion;  <br>
+- No painel ao lado direito da tela, encontre o valor ProductName, dê um duplo clique sobre o mesmo e altere os dados  deste valor para Windows 10 Home Single Language;<br>
+- Encontre o valor EditionID, dê um duplo clique sobre o mesmo e altere os dados deste valor para CoreSingleLanguage; <br>
+ 
+- Em seguida, executar o arquivo Setup.exe dentro do arquivo ISO baixado. <br>
+ 
+OBS.: Caso o procedimento seja efetuado com sucesso, será apresentada a edição correta do Windows na tela de confirmação da instalação.<br>
+ 
+Valores para Windows 8: <br>
+ 
+ProductName: Windows 8 Single Language   <br>
+EditionID: CoreSingleLanguage <br>
+ 
+ProductName: Windows 8   <br>
+EditionID: Core <br>
+ 
+ProductName: Windows 8 Pro <br>
+EditionID: Professional <br>
+ 
+Valores para Windows 8.1: <br>
+ 
+ProductName: Windows 8.1 Single Language   <br>
+EditionID: CoreSingleLanguage <br>
+  
+ProductName: Windows 8.1   <br>
+EditionID: Core <br>
+ 
+ProductName: Windows 8.1 Pro <br>
+EditionID: Professional <br>
+ 
+Valores para Windows 10: <br>
+ 
+ProductName: Windows 10 Home Single Language   <br>
+EditionID: CoreSingleLanguage <br>
+ 
+ProductName: Windows 10 Home   <br>
+EditionID: Core <br>
+ 
+ProductName: Windows 10 Pro <br>
+EditionID: Professional <br>
+
+Mudar edição sem midia.  <br>
+
+use o aka.ms/noinplace <br>
