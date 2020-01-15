@@ -91,3 +91,10 @@ Saber chave do Windows
 https://answers.microsoft.com/pt-br/windows/forum/windows_10-windows_install/como-descobrir-a-chave-de-ativa%c3%a7%c3%a3o-do/2000e08d-649a-4811-a969-61acbfb483a3?tm=1515253063849
 
 
+**Chaves padrões Windows 10 **<br>
+
+10 do Windows Home Edition YTMG3-N6DKC-DKB77-7M9GH-8HVX7 <br>
+10 do Windows Home Edition único idioma BT79Q-G7N6G-PGBYW-4YWX6-6F4BT <br>
+Windows 10 Pro Edition VK7JG-NPHTM-C97JM-9MPGT-3V66T <br>
+Windows 10 N Home Edition 4CPRK-NM3K3-X6XXQ-RXX86-WXCHW <br>
+Windows 10 N Pro Edition 2B87N-8KFHP-DKV6R-Y2C8J-PKCKT <br>
