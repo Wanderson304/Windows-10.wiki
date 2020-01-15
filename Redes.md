@@ -26,3 +26,10 @@ Netsh winsock reset  <br>
 
 - Realizar ping forçado usar o IPV4 <br>
   -- ping -4 [Site] <br>
+
+1-) Temos o problema conhecido de alguns provedores como a OI (principal ofensora de nossos problemas com ativação). <br>
+Desconfiem disso ao lidar com ativações. Tentem usar os endereços da própria OI (fornecido em outros e-mails), DNS da  Google, da Cisco (OpenDNS) ou ainda da Level. Seguem abaixo: <br>
+Google = 8.8.8.8//8.8.4.4 <br>
+OpenDNS = 208.67.222.222 // 208.67.220.220 <br>
+Level 3 = 4.2.2.1 // 4.2.2.2 // 4.2.2.3 // 4.2.2.4 <br>
+
