@@ -93,8 +93,8 @@ https://answers.microsoft.com/pt-br/windows/forum/windows_10-windows_install/com
 
 **Chaves padrões Windows 10 **<br>
 
-10 do Windows Home Edition YTMG3-N6DKC-DKB77-7M9GH-8HVX7 <br>
-10 do Windows Home Edition único idioma BT79Q-G7N6G-PGBYW-4YWX6-6F4BT <br>
+Windows Home 10 Edition YTMG3-N6DKC-DKB77-7M9GH-8HVX7 <br>
+Windows Home 10 Edition único idioma BT79Q-G7N6G-PGBYW-4YWX6-6F4BT <br>
 Windows 10 Pro Edition VK7JG-NPHTM-C97JM-9MPGT-3V66T <br>
 Windows 10 N Home Edition 4CPRK-NM3K3-X6XXQ-RXX86-WXCHW <br>
 Windows 10 N Pro Edition 2B87N-8KFHP-DKV6R-Y2C8J-PKCKT <br>
