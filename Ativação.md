@@ -98,3 +98,30 @@ Windows Home 10 Edition único idioma BT79Q-G7N6G-PGBYW-4YWX6-6F4BT <br>
 Windows 10 Pro Edition VK7JG-NPHTM-C97JM-9MPGT-3V66T <br>
 Windows 10 N Home Edition 4CPRK-NM3K3-X6XXQ-RXX86-WXCHW <br>
 Windows 10 N Pro Edition 2B87N-8KFHP-DKV6R-Y2C8J-PKCKT <br>
+
+Não é necessário baixar uma mídia ou Reiniciar o PC. <br>
+
+Ai vai alguns exemplos dos comandos que devem ser executados no CMD com privilégios de Admin: <br>
+
+Windows 10 Home para Home Single Language: <br>
+Changepk /productkey 7HNRX-D7KGG-3K4RQ-4WPJ4-YTDFH <br>
+
+Windows 10 Home Single Language para Home: <br>
+Changepk /productkey TX9XD-98N7V-6WMQ6-BX7FG-H8Q99 <br>
+
+Windows 10 Home Single Language/Home para Professional: <br>
+Changepk /productkey VK7JG-NPHTM-C97JM-9MPGT-3V66T <br>
+
+Windows 10 Enterprise para Professional: <br>
+Changepk /productkey VK7JG-NPHTM-C97JM-9MPGT-3V66T <br>
+
+Dica: é possível alterar de uma edição para outra entre Education, Enterprise e Professional no Windows 10, sendo assim  <br>basta utilizar o comando acima utilizando a chave de produto genérica necessária. <br>
+
+Chaves de Produto Genéricas Windows 10 <br>
+Versão	Product Key Genérica <br>
+Windows 10 Home Single Language	7HNRX-D7KGG-3K4RQ-4WPJ4-YTDFH <br>
+Windows 10 Home	TX9XD-98N7V-6WMQ6-BX7FG-H8Q99 <br>
+Windows 10 Pro	VK7JG-NPHTM-C97JM-9MPGT-3V66T <br>
+Windows 10 Enterprise	NPPR9-FWDCX-D2C8J-H872K-2YT43 <br>
+Windows 10 Education	YNMGQ-8RYV3-4PGQ3-C8XTP-7CFBY <br>
+
