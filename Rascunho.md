@@ -72,4 +72,27 @@ vaga Totvs: <br>
 https://www.google.com.br/search?source=hp&ei=dFQeXq6nC9ub5OUPlv6QgAE&q=vagas+analista+de+suporte+junior&oq=vaga+analista+de+ti+ju&gs_l=psy-ab.3.0.0i22i30.1573.5549..7422...0.0..0.134.2078.19j4......0....1..gws-wiz.....0..0j0i131j33i22i29i30.0g3e2AP5jGQ&ibp=htl;jobs&sa=X&ved=2ahUKEwjOjovlpITnAhV1H7kGHfJeANYQp4wCMAJ6BAgMEAE#htilrad=100.0&htivrt=jobs&fpstate=tldetail&htichips=date_posted:3days&htischips=date_posted;3days&htidocid=ON3ggLBIbOo0o2VUAAAAAA%3D%3D
 
 
+Son: https://scratch.mit.edu/ - Home <br>
+son: https://scratch.mit.edu/projects/84781276/ - pop <br>
+son: https://scratch.mit.edu/projects/106295886/ - pop 2 <br>
+son: https://scratch.mit.edu/projects/140925445/ - pop 3 <br>
+son: https://scratch.mit.edu/projects/135574435/ - pop 4 <br>
+son: https://scratch.mit.edu/projects/137927494/ - pop 5 <br>
+son: https://scratch.mit.edu/projects/136043988/ - pop 6 <br>
+son: https://scratch.mit.edu/projects/72096110/ - Alan Walker - Fade (NO COPYRIGHT) <br>
+son: https://scratch.mit.edu/projects/2246729/ -  HD Christina Perri- A Thousand Years <br>
+son: https://scratch.mit.edu/projects/135574435/ - In The Name Of Love - Bebe Rexha <br>
+son: https://scratch.mit.edu/projects/137580434/ - Shawn Mendes - Mercy remix <br>
+son: https://scratch.mit.edu/projects/135575475/ - Ariana Grande ft Nicki Manaj- Side To Side remix <br>
+son: https://scratch.mit.edu/projects/158763291/ - It aint me- Kygo (Selena Gomez) <br>
+son: https://scratch.mit.edu/projects/171899828/ - beyonce- If i were a boy. <br>
+son: https://scratch.mit.edu/projects/139699555/ - love on the brain <br>
+son: https://scratch.mit.edu/projects/20946756/ - Titanium <br>
+son: https://scratch.mit.edu/projects/958400/ - Unbrella <br>
+son: https://scratch.mit.edu/projects/262069211/ - Alan Walker <br>
+son: https://scratch.mit.edu/projects/337471818/ - Alan Walker (Coleção) <br>
+son: https://scratch.mit.edu/projects/128431739/ - Break Every Chain  <br>
+son: https://scratch.mit.edu/projects/113220101/ - Justin Bieber <br>
+son: https://scratch.mit.edu/projects/139640353/ - NCS Eletrônicas  <br>
+
 
