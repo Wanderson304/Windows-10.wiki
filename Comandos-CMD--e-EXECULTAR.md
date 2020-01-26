@@ -93,7 +93,7 @@ ipconfig  /registerdns registra
 ipconfig /flushdns  limpas os caches de DNS
 
 
-RevelaR CHAVE OEM. Use no CMD EM MODO AVANÇADO OEM 
+RevelaR CHAVE OEM. Use no CMD EM MODO AVANÇADO OEM <br>
 wmic path softwareLicensingService get OA3xOriginalProductKey
 
 prefetch - Limpar arquivos de cache
