@@ -10,9 +10,9 @@ senha
 
 -----------------------------------------------------
 
-Descobrir qual a edição da midia: <br>
+Descobrir qual a edição da midia: [Saiba mais](https://www.winhelponline.com/blog/iso-find-windows-build-version-edition-using-dism/)<br>
 
-[] Unidade onde está a mídia. <br>
+[] Unidade onde está a mídia. <br> 
 dism /Get-WimInfo /WimFile:[F]:\sources\install.wim 
 
 -----------------------------------------------------
