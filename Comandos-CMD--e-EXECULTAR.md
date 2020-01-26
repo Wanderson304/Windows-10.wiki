@@ -8,6 +8,12 @@ escreva:
 tpb/login de rede
 senha
 
+-----------------------------------------------------
+
+Descobrir qual a edição da midia: <br>
+
+[] Unidade onde está a mídia. <br>
+dism /Get-WimInfo /WimFile:[F]:\sources\install.wim 
 
 -----------------------------------------------------
 PROXY NET 
