@@ -33,3 +33,8 @@ Google = 8.8.8.8//8.8.4.4 <br>
 OpenDNS = 208.67.222.222 // 208.67.220.220 <br>
 Level 3 = 4.2.2.1 // 4.2.2.2 // 4.2.2.3 // 4.2.2.4 <br>
 
+**Wxibir proxy ativo** <br>
+netsh winhttp show proxy <br>
+
+**Remover proxy** <br>
+netsh winhttp reset proxy  <br>
