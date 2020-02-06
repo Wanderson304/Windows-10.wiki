@@ -100,4 +100,6 @@ son: https://scratch.mit.edu/projects/128431739/ - Break Every Chain  <br>
 son: https://scratch.mit.edu/projects/113220101/ - Justin Bieber <br>
 son: https://scratch.mit.edu/projects/139640353/ - NCS Eletrônicas  <br>
 
+Frase tatuagem: <br>
 
+Se as feridas do teu próximo não lhe causam dor, a sua doença é pior do que a dele. <br>
