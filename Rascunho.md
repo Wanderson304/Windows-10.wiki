@@ -102,4 +102,4 @@ son: https://scratch.mit.edu/projects/139640353/ - NCS Eletrônicas  <br>
 
 Frase tatuagem: <br>
 
-Se as feridas do teu próximo não lhe causam dor, a sua doença é pior do que a dele. <br>
+"Se as feridas do teu próximo não lhe causam dor, a sua doença é pior do que a dele. "<br>
