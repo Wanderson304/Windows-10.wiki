@@ -8,8 +8,9 @@ https://answers.microsoft.com/pt-br/windows/forum/windows_10-windows_install/err
 Soluções de instalação:
 https://answers.microsoft.com/en-us/windows/forum/windows_10-windows_install-winpc/how-to-perform-a-repair-upgrade-using-the-windows/35160fbe-9352-4e70-9887-f40096ec3085
 
-Formatar HD usando Disck part
-http://www.webinteratividade.com/wordpress/?p=300
+[Formatar HD usando Disck part](http://www.webinteratividade.com/wordpress/?p=300) <br>
+
+[Formatar HD usando Disck part II](https://answers.microsoft.com/pt-br/windows/forum/all/formatando-o-hd-pelo-cmd-na-instala%C3%A7%C3%A3o/625dee5c-c731-4cce-a4be-7820e154cd45) <br>
 
 Diferença MBR e GPT
 https://pplware.sapo.pt/gadgets/hardware/qual-a-diferena-entre-mbr-e-gpt/
