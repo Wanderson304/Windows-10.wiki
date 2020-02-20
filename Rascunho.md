@@ -120,13 +120,15 @@ pseixas@1500fh.com <br>
 
 Atendente! 
 
-O superior de Jhon pede para velo em um local loja da cidade. Jhon tenta explicar ao seu superior o que foi atedido por uma mulher na central de suporte do seu cartão de crédito mas ao procurar dados sobre a mulher verifcou que ela estava morta.
+O superior de Jhon pede para velo em um local loge da cidade. Jhon tenta explicar ao seu superior o que foi atedido por uma mulher na central de suporte do seu cartão de crédito mas ao procurar dados sobre a mulher verifcou que ela estava morta.
 
-O superior de Jhon diz que ele precisa ir o pisciquiatra pois está tendo alucinações e que pode ter confundido os dados da mulher. O superior diz a Jhon que ele tem trabalhado muito. 
+O superior de Jhon diz que ele precisa ir ao pisciquiatra pois está tendo alucinações e que pode ter confundido os dados entre as  mulheres. O superior diz a Jhon que ele tem trabalhado muito. 
 
-O superior de Jhon confirma que a mulher a qual pesquisou realmente se chama ana e que tudo não passou de uma mal intendido. 
+O superior de Jhon confirma que a mulher a qual pesquisou realmente se chama Ana e que tudo não passou de uma mal intendido. Pois a mulher realemnte morreu. O superior de Jhon mostra fotos do garoto com uma mulher e explica que a mãe do menino morreu há oito anos em um acidente ao tentar salvalo mas insirte em dizer quer Ana a qual ele falou na central de cartão de crédito não e a ana que ele pesquusou não são a mesma pessoa.
 
 Jho tenta explicar ao superior sobre o local onde ficar a empresa de atendimento. Jhon e o superior vão até o local e agora Jhon vê o coletivo e muitas pessoas entrando na empresa. O superior de Jhon explica que quando ele estava lá pela primeira vez não havia expediente.
 
-Ana após uma semana do ocorrido Ana ainda está confusa. A empresa a qual trabalha percebe a situação e mostra a ela que está mais que viva. Ela é levada para vÊ seu filho na escola e vê o bairro onde mora. Ana fica mais aliviada e convencida que tudo não passou de um desgaste emocional e canssaçõ físico.
+Jhon pede para que seu superior ligue para a central de cartões e desta vez o superior de Jhon usa engenharia social para obter dados da atendente. Em seguida o superior de Jhon localiza a atendente em redes sociais outros cadstros públicos e mostra ao Jhon que a atendente exitste.
+
+Após uma semana do ocorrido, Ana ainda está confusa. A empresa a qual trabalha percebe a situação e mostra a ela que ela está mais que viva. Ela é levada para vê seu filho na escola e vê o bairro onde mora. Ana fica mais aliviada e convencida que tudo não passou de um desgaste emocional e canssaçõ físico a qual gerou pertubação em sua mente.
 
