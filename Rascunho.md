@@ -128,4 +128,4 @@ O superior de Jhon confirma que a mulher a qual pesquisou realmente se chama ana
 
 Jho tenta explicar ao superior sobre o local onde ficar a empresa de atendimento. Jhon e o superior vão até o local e agora Jhon vê o coletivo e muitas pessoas entrando na empresa. O superior de Jhon explica que quando ele estava lá pela primeira vez não havia expediente.
 
-Ena após uma semana do ocorrido Ana ainda está confusa. A empresa a qual trabalha percebe a situação e mostra a ela que está mais que viva. Ela é levada para vÊ seu filho na escola e vê o bairro onde mora. Ana fica mais aliviada e convencida que tudo não passou de um desgaste emicional e canssaçõ fisico.
+Ena após uma semana do ocorrido Ana ainda está confusa. A empresa a qual trabalha percebe a situação e mostra a ela que está mais que viva. Ela é levada para vÊ seu filho na escola e vê o bairro onde mora. Ana fica mais aliviada e convencida que tudo não passou de um desgaste emocional e canssaçõ físico.
