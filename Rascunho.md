@@ -109,9 +109,10 @@ pseixas@1500fh.com <br>
 
 ========================== <br>
 
-- o médico que morreu resurge.
 - O superior de Jhon foi comprado para convencelo que nada estava acontecendo.
-
+- A empresa cria uma simulação para ana acreditar que está desgaste emocional e oferece apoio Piscicologico.
+- o médico que morreu resurge e fala a ao Jhon que estão criando um senário para ele esquecer o que realemnte está acontecendo.
+- A empresa de Call center realemnte existe.
 
 ========================== <br>
 
@@ -127,3 +128,4 @@ O superior de Jhon confirma que a mulher a qual pesquisou realmente se chama ana
 
 Jho tenta explicar ao superior sobre o local onde ficar a empresa de atendimento. Jhon e o superior vão até o local e agora Jhon vê o coletivo e muitas pessoas entrando na empresa. O superior de Jhon explica que quando ele estava lá pela primeira vez não havia expediente.
 
+Ena após uma semana do ocorrido Ana ainda está confusa. A empresa a qual trabalha percebe a situação e mostra a ela que está mais que viva. Ela é levada para vÊ seu filho na escola e vê o bairro onde mora. Ana fica mais aliviada e convencida que tudo não passou de um desgaste emicional e canssaçõ fisico.
