@@ -128,7 +128,10 @@ O superior de Jhon confirma que a mulher a qual pesquisou realmente se chama Ana
 
 Jho tenta explicar ao superior sobre o local onde ficar a empresa de atendimento. Jhon e o superior vão até o local e agora Jhon vê o coletivo e muitas pessoas entrando na empresa. O superior de Jhon explica que quando ele estava lá pela primeira vez não havia expediente.
 
-Jhon pede para que seu superior ligue para a central de cartões e desta vez o superior de Jhon usa engenharia social para obter dados da atendente. Em seguida o superior de Jhon localiza a atendente em redes sociais outros cadstros públicos e mostra ao Jhon que a atendente exitste.
+Jhon pede para que seu superior ligue para a central de cartões e desta vez o superior de Jhon usa engenharia social para obter dados da atendente. Em seguida o superior de Jhon localiza a atendente em redes sociais outros cadstros públicos e mostra ao Jhon que a atendente exitste. 
+
+Jhon ainda está sendo acusado de fraudar cartões e por isso precisa marter-se a nonimo até provar sua inocência.
+Jhon percebe que está sendo monitorado mas parece que o que ou quem está monitorando não que machucalo.
 
 Após uma semana do ocorrido, Ana ainda está confusa. A empresa a qual trabalha percebe a situação e mostra a ela que ela está mais que viva. Ela é levada para vê seu filho na escola e vê o bairro onde mora. Ana fica mais aliviada e convencida que tudo não passou de um desgaste emocional e canssaçõ físico a qual gerou pertubação em sua mente.
 
