@@ -106,3 +106,24 @@ Frase tatuagem: <br>
 
 http://www.1500fh.com/ <br>
 pseixas@1500fh.com <br>
+
+========================== <br>
+
+- o médico que morreu resurge.
+- O superior de Jhon foi comprado para convencelo que nada estava acontecendo.
+
+
+========================== <br>
+
+
+
+Atendente! 
+
+O superior de Jhon pede para velo em um local loja da cidade. Jhon tenta explicar ao seu superior o que foi atedido por uma mulher na central de suporte do seu cartão de crédito mas ao procurar dados sobre a mulher verifcou que ela estava morta.
+
+O superior de Jhon diz que ele precisa ir o pisciquiatra pois está tendo alucinações e que pode ter confundido os dados da mulher. O superior diz a Jhon que ele tem trabalhado muito. 
+
+O superior de Jhon confirma que a mulher a qual pesquisou realmente se chama ana e que tudo não passou de uma mal intendido. 
+
+Jho tenta explicar ao superior sobre o local onde ficar a empresa de atendimento. Jhon e o superior vão até o local e agora Jhon vê o coletivo e muitas pessoas entrando na empresa. O superior de Jhon explica que quando ele estava lá pela primeira vez não havia expediente.
+
