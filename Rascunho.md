@@ -124,7 +124,7 @@ O superior de Jhon pede para velo em um local loge da cidade. Jhon tenta explica
 
 O superior de Jhon diz que ele precisa ir ao pisciquiatra pois está tendo alucinações e que pode ter confundido os dados entre as  mulheres. O superior diz a Jhon que ele tem trabalhado muito. 
 
-O superior de Jhon confirma que a mulher a qual pesquisou realmente se chama Ana e que tudo não passou de uma mal intendido. Pois a mulher realemnte morreu. O superior de Jhon mostra fotos do garoto com uma mulher e explica que a mãe do menino morreu há oito anos em um acidente ao tentar salvalo mas insirte em dizer quer Ana a qual ele falou na central de cartão de crédito não e a ana que ele pesquusou não são a mesma pessoa.
+O superior de Jhon confirma que a mulher a qual pesquisou realmente se chama Ana e que tudo não passou de uma mal intendido. Pois a mulher realemnte morreu. O superior de Jhon mostra fotos do garoto com uma mulher e explica que a mãe do menino morreu há oito anos em um acidente ao tentar salvalo, mas insirte em dizer quer Ana a qual ele falou na central de cartão de crédito não e a ana que ele pesquusou não são a mesma pessoa. O superior mostra fotos da Ana a qual ele conversou ao telefone porém pede a ele para não se aproximar pois está sendo procurado e tentar se aproximar dela poderia ser caracterizado como assédio ou perseguição. Jhon concorda com seu superior.
 
 Jho tenta explicar ao superior sobre o local onde ficar a empresa de atendimento. Jhon e o superior vão até o local e agora Jhon vê o coletivo e muitas pessoas entrando na empresa. O superior de Jhon explica que quando ele estava lá pela primeira vez não havia expediente.
 
