@@ -113,6 +113,8 @@ pseixas@1500fh.com <br>
 - A empresa cria uma simulação para ana acreditar que está desgaste emocional e oferece apoio Piscicologico.
 - o médico que morreu resurge e fala a ao Jhon que estão criando um senário para ele esquecer o que realemnte está acontecendo.
 - A empresa de Call center realemnte existe.
+- Resaltar que antes de tudo Jhon estava trabalalhando em uma investigação sobre o prefeito da cidade e o mesmo pode estár armando tudo para que as altoridades pensem que Jhon está louco eo afaste das investigações.
+
 
 ========================== <br>
 
