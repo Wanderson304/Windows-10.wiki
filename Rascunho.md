@@ -122,6 +122,8 @@ O superior de Jhon diz a ele que devido o diagnostico dado pela piscicologa ele 
 
 Antes que Jhon tome os medicamento indicados que na verdade são medicamento para prejudicar seu cerelo ele recebe uma mensagem de texto de um remetente desconhecido. O remetente pede fala para Jho que a piscicolga e seu chefe foram comprados e estão tentando esconder a verdade. Porém pede ao Jhon que Jogue o jogo para não ir preso ou perder a chance de saber toda a verdade. (Aqui a audiencia vai pensar que é ana que está falando com Jhon mas é o hacker ajudando o Dr. O mesmo que é especialista em Machine elarne)
 
+O remetente informa ao Jhon que a mulher que seu superior mostrou não era a Ana e que tudo foi montado que que ele não seguise com sua investigação sobre ana. Nossaaaaaaaaaaaaaa! 
+
 Jhon vai para uma sela especial na corregedoria de policia enquanto aguarda para se apresentar em sua defesa sobre a acusação de fraude de cartão de crédito)
 
 
