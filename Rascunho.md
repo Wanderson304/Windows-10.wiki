@@ -114,6 +114,8 @@ pseixas@1500fh.com <br>
 - o médico que morreu resurge e fala a ao Jhon que estão criando um senário para ele esquecer o que realemnte está acontecendo.
 - A empresa de Call center realemnte existe.
 - Resaltar que antes de tudo Jhon estava trabalalhando em uma investigação sobre o prefeito da cidade e o mesmo pode estár armando tudo para que as altoridades pensem que Jhon está louco eo afaste das investigações.
+- O médico neurocirugia não sabia que iria ajuda-lo. Nada melhor que um especialista em investigações criminosas para desvender o maior crime que o pais já vira. O médico com uma ajuda de um hacker provocu o problema na fatura de Jhon para que ele podesse falar com ana. O médico teve ajuda de um vendedora de cartão de crédito para vender o marca de cartão a qual recebinha serviço da corpo.inc e o hacker  provocou a o erro na fatura e em seguida rotiou a ligação até ana....
+O médico sabia que o Jhon poderia ajuda-lo. 
 
 
 ========================== <br>
