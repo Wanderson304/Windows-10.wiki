@@ -117,8 +117,14 @@ pseixas@1500fh.com <br>
 - O médico neurocirugia não sabia que iria ajuda-lo. Nada melhor que um especialista em investigações criminosas para desvender o maior crime que o pais já vira. O médico com uma ajuda de um hacker provocu o problema na fatura de Jhon para que ele podesse falar com ana. O médico teve ajuda de um vendedora de cartão de crédito para vender o marca de cartão a qual recebinha serviço da corpo.inc e o hacker  provocou a o erro na fatura e em seguida rotiou a ligação até ana....
 O médico sabia que o Jhon poderia ajuda-lo. 
 
-- O chefe de Jhon o leva a pisciciloga da equipe policial. A pisciloga coleta informações de Jhon (A piscicologa foi comprada pela inc) a piscicologa convence Jhon que ele está com proplemas piscicologicos e que teve passar por tratamento. 
-O superior de Jhon diz a ele que devido o diagnostico dado pela piscicologa ele pode ter o proceso de acusação de fraude de cartão de créidito tratada na correjedoria policial a qual trabalha mas Jhon tem que cooperar e tomar os médicamentos indicados pela piscicologa.
+- O chefe de Jhon o leva a pisciciloga da equipe policial. A pisciloga coleta informações de Jhon (A piscicologa foi comprada pela inc e tentar descobrir se Jhon sabe de algo sobre Ana) a piscicologa convence Jhon que ele está com proplemas piscicologicos e que teve passar por tratamento. 
+O superior de Jhon diz a ele que devido o diagnostico dado pela piscicologa ele pode ter o proceso de acusação de fraude de cartão de créidito tratada na correjedoria policial a qual trabalha mas Jhon tem que cooperar e tomar os médicamentos indicados pela piscicologa. Há alguém tentando confundir Jhon e querendo deixa-lo completamente louco.
+
+Antes que Jhon tome os medicamento indicados que na verdade são medicamento para prejudicar seu cerelo ele recebe uma mensagem de texto de um remetente desconhecido. O remetente pede fala para Jho que a piscicolga e seu chefe foram comprados e estão tentando esconder a verdade. Porém pede ao Jhon que Jogue o jogo para não ir preso ou perder a chance de saber toda a verdade. (Aqui a audiencia vai pensar que é ana que está falando com Jhon mas é o hacker ajudando o Dr. O mesmo que é especialista em Machine elarne)
+
+Jhon vai para uma sela especial na corregedoria de policia enquanto aguarda para se apresentar em sua defesa sobre a acusação de fraude de cartão de crédito)
+
+
 
 ========================== <br>
 
