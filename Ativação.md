@@ -125,3 +125,4 @@ Windows 10 Pro	VK7JG-NPHTM-C97JM-9MPGT-3V66T <br>
 Windows 10 Enterprise	NPPR9-FWDCX-D2C8J-H872K-2YT43 <br>
 Windows 10 Education	YNMGQ-8RYV3-4PGQ3-C8XTP-7CFBY <br>
 
+Recrear o serviço de proteção de software: <br>
