@@ -1,6 +1,8 @@
 Comandos CMD  e EXECULTAR
 
 
+[Lista de comandos via CMD e Terminal - Coletania de comandos](https://ss64.com/) <br>
+
 sOLUCIONAR PROBLEMAS DE ACESSAR IE na máquina
 
 escreva:
