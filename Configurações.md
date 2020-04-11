@@ -21,5 +21,14 @@ http://www.softdownload.com.br/10-dicas-deixar-windows-10-rapido.html
 Windows 10 Excessão
 http://www.microsoft.com/pt-br/accessibility/windows10upgrade
 
+**Firewall** <br>
+
+[Windows Defender firewall com segurança avançada](https://docs.microsoft.com/pt-br/windows/security/threat-protection/windows-firewall/windows-firewall-with-advanced-security) <br>
+
+**AppLocker**
+
+[AppLocker](https://docs.microsoft.com/pt-br/windows/security/threat-protection/windows-defender-application-control/applocker/applocker-overview) <br>
+
+
 
 
