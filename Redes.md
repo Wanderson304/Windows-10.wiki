@@ -38,3 +38,6 @@ netsh winhttp show proxy <br>
 
 **Remover proxy** <br>
 netsh winhttp reset proxy  <br>
+
+**Exibir históricos de IPs do hots** <br>
+srp -a <br>
