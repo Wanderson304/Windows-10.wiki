@@ -53,4 +53,7 @@ Microsoft Office - Ferramentas de reparo <br>
 Microsoft Office Configuration Analyzer Tool 2.2 <br>
 https://www.microsoft.com/en-us/download/details.aspx?id=36852 <br>
 
+[Process Explorer](https://docs.microsoft.com/en-us/sysinternals/downloads/process-explorer) - Tesk Manager melhorado. <br>
+[Diagnostic and Recovery Toolset](https://docs.microsoft.com/pt-br/microsoft-desktop-optimization-pack/dart-v10/) - Diagnostico do Winodws melhorado
+
 
