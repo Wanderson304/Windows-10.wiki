@@ -41,3 +41,6 @@ netsh winhttp reset proxy  <br>
 
 **Exibir históricos de IPs do hots** <br>
 srp -a <br>
+
+**Habilitar greciamento remoto para uso de log** <br>
+cmd:   Winrm qc <br>
