@@ -1,5 +1,7 @@
 **Configuração e Solução de Problemas**
 
+[Windows desativa o adaptador de rede](https://www.youtube.com/watch?v=EkuWxtV6A3s) <br>
+
 Redefinir configurações de redes.
 
 ipconfig /release   <br>
