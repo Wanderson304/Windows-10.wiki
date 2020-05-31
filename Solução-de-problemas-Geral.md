@@ -2,6 +2,8 @@
 
 [Solucionar problemas de clientes do Windows 10 - Geral](https://docs.microsoft.com/pt-br/windows/client-management/windows-10-support-solutions)<br>
 
+[Solução de problemas avançada para erros de inicialização do Windows](https://docs.microsoft.com/pt-br/windows/client-management/troubleshoot-windows-startup) <br>
+
 Windows 10 - Tela Azul
 
 •Restaurar o Sistema a uma data anterior: •Clique em Soluções de Problemas > Opções Avançadas > Restauração do Sistema, escolha uma data e prossiga com os passos de restauração.
