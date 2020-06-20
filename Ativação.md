@@ -1,93 +1,92 @@
 **Ativação do Windows 10**
 
 
-Chaves padrão
+Chaves padrão <br>
 https://sites.google.com/site/chavedowindows/serial-de-ativacao-windows-10-todos
 
-Rearma o Windows 
-Rearma o Windows
-Slmgr /cpky 
-Slmgr /upk 
-Slmgr /rilc 
-Slmgr /rearm 
-Reiniciamos o computador.
+Rearma o Windows  <br>
+Slmgr /cpky  <br>
+Slmgr /upk  <br>
+Slmgr /rilc <br>
+Slmgr /rearm  <br>
+Reiniciamos o computador. <br>
 
-Coletar chave da Bios...
+Coletar chave da Bios... <br>
 https://answers.microsoft.com/pt-br/windows/forum/all/como-descobrir-a-chave-de-ativa%c3%a7%c3%a3o-do/2000e08d-649a-4811-a969-61acbfb483a3
 
-Ativar via cmd
+Ativar via cmd <br> <br>
 https://social.technet.microsoft.com/wiki/contents/articles/7743.ativando-o-windows-7-por-linha-de-comando-pt-br.aspx
 
 =======================================================================================================================================
 
-Troca de placa mãe - Solução de problemas de ativação
+Troca de placa mãe - Solução de problemas de ativação <br>
 
 
-O KB 3082672 foi atualizado para contemplar um cenário específico e temporário:
+O KB 3082672 foi atualizado para contemplar um cenário específico e temporário: <br>
 
-Se o cliente associou sua licença do Windows 10 à Conta Microsoft antes de fazer a troca de placa-mãe:
+Se o cliente associou sua licença do Windows 10 à Conta Microsoft antes de fazer a troca de placa-mãe: <br>
 
-Use a Solução de Problemas de Ativação para transferir sua licença. Se o cliente não conseguir resolver este cenário usando essa ferramenta, então ele terá direito a substituição da chave de produto.
+Use a Solução de Problemas de Ativação para transferir sua licença. Se o cliente não conseguir resolver este cenário <br>usando essa ferramenta, então ele terá direito a substituição da chave de produto. <br>
 
-Essa substituição de chave será limitada a apenas uma e feita em caráter de exceção. Se ele já foi atendido neste cenário, não será mais elegível.
+Essa substituição de chave será limitada a apenas uma e feita em caráter de exceção. Se ele já foi atendido neste cenário, não será mais elegível. <br>
 
-Este cenário de exceção tem validade até 18/02/2020 (não mencione esta data para os clientes)
+Este cenário de exceção tem validade até 18/02/2020 (não mencione esta data para os clientes) <br>
 
-Após 18/02/2020 a solução deverá ser feita exclusivamente via Solução de Problemas de Ativação e a substituição de chave não será mais permitida.
+Após 18/02/2020 a solução deverá ser feita exclusivamente via Solução de Problemas de Ativação e a substituição de chave não será mais permitida. <br>
 
-Dúvidas, procure seu Supervisor(a) ou Tech Coach.
+Dúvidas, procure seu Supervisor(a) ou Tech Coach. <br>
 
-Padrão do serviço Proteção de Software
-http://answers.microsoft.com/pt-br/windows/forum/windows_7-windows_install/d%C3%BAvidas-sobre-o-servi%C3%A7o-de/c91f155a-9684-4170-a504-8893fdf0b8ca?auth=1
+Padrão do serviço Proteção de Software <br>
+http://answers.microsoft.com/pt-br/windows/forum/windows_7-windows_install/d%C3%BAvidas-sobre-o-servi%C3%A7o-de/c91f155a-9684-4170-a504-8893fdf0b8ca?auth=1 <br>
 
-Erros de ativação
+Erros de ativação <br> 
 http://windows.microsoft.com/pt-br/windows-10/activation-errors-windows-10
 
-Coletar chave da Bios
+Coletar chave da Bios <br>
 http://www.thewindowsclub.com/find-windows-product-key
 
 
-Remover chave do Windows - SLMGR
-http://www.andersonpatricio.org/desinstalando-chave-de-ativacao-windows/
+Remover chave do Windows - SLMGR <br>
+http://www.andersonpatricio.org/desinstalando-chave-de-ativacao-windows/ <br>
 
-Windows 10
-
-Erros ativação:
+Windows 10 <br>
+ 
+Erros ativação: <br>
 https://support.lenovo.com/bd/en/documents/ht103749
 
-Ativação
+Ativação <br>
 
-Erros de ativação
-http://windows.microsoft.com/pt-br/windows-8/activation-errors
+Erros de ativação <br>
+http://windows.microsoft.com/pt-br/windows-8/activation-errors <br>
 
-Erros de ativação 2
-https://support.microsoft.com/pt-br/kb/938450
+Erros de ativação 2 <br>
+https://support.microsoft.com/pt-br/kb/938450 <br>
 
 Erro  0xC004F074 - http://www.yac.mx/pt/pc-tech-tips/windows-8/how-to-fix-activation-error-0xc004f0740-in-windows-8.html
 
-Perguntas sobre ativação
-https://support.microsoft.com/pt-br/kb/950929
+Perguntas sobre ativação <br>
+https://support.microsoft.com/pt-br/kb/950929 <br>
 
-Código de Erro 8007000D "Está copia não é original"
-https://support.microsoft.com/pt-br/kb/2230957 
+Código de Erro 8007000D "Está copia não é original" <br>
+https://support.microsoft.com/pt-br/kb/2230957  <br>
 
-Erro: 0xC004F074
+Erro: 0xC004F074 <br>
 
-http://www.yac.mx/pt/pc-tech-tips/windows-8/how-to-fix-activation-error-0xc004f0740-in-windows-8.html
+http://www.yac.mx/pt/pc-tech-tips/windows-8/how-to-fix-activation-error-0xc004f0740-in-windows-8.html <br>
 
 Opções de ativação Windows 10
 https://support.microsoft.com/pt-br/help/20527/windows-10-activation-troubleshooter
 
-Ferramenta para coletar chave do Windows 
-https://gallery.technet.microsoft.com/Coletar-chave-do-Windows-7-f8efaa74
+Ferramenta para coletar chave do Windows  <br>
+https://gallery.technet.microsoft.com/Coletar-chave-do-Windows-7-f8efaa74 <br>
 
-Tabela para saber o tipo de licença do Windows 
-https://support.microsoft.com/pt-br/help/12440/windows-10-activation
+Tabela para saber o tipo de licença do Windows  <br>
+https://support.microsoft.com/pt-br/help/12440/windows-10-activation <br>
 
-Comando para alterar a chave do WIndows 10 Enteprise para Windows 10 home ou vice versa
-Changepk.exe /productkey xxxxx-xxxxx-xxxxx-xxxxx-xxxxx
+Comando para alterar a chave do WIndows 10 Enteprise para Windows 10 home ou vice versa <br>
+Changepk.exe /productkey xxxxx-xxxxx-xxxxx-xxxxx-xxxxx <br>
 
-Saber chave do Windows
+Saber chave do Windows <br>
 https://answers.microsoft.com/pt-br/windows/forum/windows_10-windows_install/como-descobrir-a-chave-de-ativa%c3%a7%c3%a3o-do/2000e08d-649a-4811-a969-61acbfb483a3?tm=1515253063849
 
 
