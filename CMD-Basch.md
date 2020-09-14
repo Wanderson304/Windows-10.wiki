@@ -3,4 +3,5 @@
 
 **Treinamentos** <br>
 
-[Curso CMD Batch Script ](https://www.youtube.com/watch?v=wru9jNgBvaI&list=PLO_mlVzHgDw02tItMApdR4MOpZB37162D) <br>
+1 - [Curso CMD Batch Script ](https://www.youtube.com/watch?v=wru9jNgBvaI&list=PLO_mlVzHgDw02tItMApdR4MOpZB37162D) <br>
+2 - [Scripts em CMD](https://www.youtube.com/watch?v=l50h2RaVsug&list=PLzeGWpM8TwAQQUwuOgszahn_NNhzMiMC_) <br>
