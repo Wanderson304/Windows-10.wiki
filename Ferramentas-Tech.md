@@ -56,6 +56,6 @@ https://www.microsoft.com/en-us/download/details.aspx?id=36852 <br>
 [Process Explorer](https://docs.microsoft.com/en-us/sysinternals/downloads/process-explorer) - Tesk Manager melhorado. <br>
 [Diagnostic and Recovery Toolset](https://docs.microsoft.com/pt-br/microsoft-desktop-optimization-pack/dart-v10/) - Diagnostico do Winodws melhorado
 
-[Ultilitário do CMD - sysinternals](https://docs.microsoft.com/pt-br/sysinternals/downloads/movefile) <br>
+[Ultilitários do CMD - sysinternals](https://docs.microsoft.com/pt-br/sysinternals/downloads/movefile) <br>
 
 
