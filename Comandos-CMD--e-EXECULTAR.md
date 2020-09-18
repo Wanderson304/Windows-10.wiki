@@ -138,3 +138,9 @@ netsh winsock reset <Aperte Enter>
 Varios comandos do executar:
 https://pplware.sapo.pt/truques-dicas/140-comandos-pelo-executar-do-windows/
 
+**PSEXEC** <br>
+
+Ferramenta de acesso remoto via CMD [PSEXEC](https://social.technet.microsoft.com/wiki/pt-br/contents/articles/52022.psexec-o-que-e-e-como-usar.aspx) <br>
+
+
+
