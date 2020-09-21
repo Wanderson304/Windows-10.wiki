@@ -1,5 +1,6 @@
 **Inplantação**
 
-1 - [Windows Deployment Services - WDS](https://itflix.eadplataforma.com/course/index/5/5#_) <br>
+1.0 - [Windows Deployment Services - WDS](https://itflix.eadplataforma.com/course/index/5/5#_) <br>
+1.1 - [Windows Deployment Services: Build Your Server From Scratch](https://www.udemy.com/course/wds-server/) <br>
 2 - [Anéis de Implantação](https://docs.microsoft.com/pt-br/windows/deployment/update/create-deployment-plan) <br>
 3 - [Curso Microsoft Windows MDT -Microsoft Deployment Toolkit](https://www.udemy.com/course/curso-microsoft-windows-mdt/) <br>
