@@ -2,6 +2,7 @@ Comandos CMD  e EXECULTAR
 
 
 [Lista de comandos via CMD e Terminal - Coletania de comandos](https://ss64.com/) <br>
+[100 comandos para você executar no Windows 10 que pouca gente conhece](https://canaltech.com.br/windows/100-comandos-para-voce-executar-no-windows-10-que-pouca-gente-conhece/) <br>
 
 sOLUCIONAR PROBLEMAS DE ACESSAR IE na máquina
 
