@@ -83,6 +83,8 @@ net localgroup jesus 123456  /add
 A descrição acima é a maneira mais rápida para criar uma conta de administrador (se você estiver em uma sessão de LMI com o cliente) <br>
 
 Abrir usuários e grupos locais: lusrmgr.msc
+
+Abrir politica de grupo: gpedit.msc [Saiba mais](https://www.techtudo.com.br/dicas-e-tutoriais/2018/05/quatro-formas-de-acessar-gpeditmsc-group-policy-editor-no-windows-10.ghtml) <br>
 ========================================================
 
 Winver - ver copilação do Windows 
