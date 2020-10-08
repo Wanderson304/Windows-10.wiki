@@ -79,7 +79,7 @@ net user jesus 123456 /add
 Adicionar ao administrador
 net localgroup jesus 123456  /add
 
-A descrição acima é a maneira mais rápida para criar uma conta de administrador (se você estiver em uma sessão de LMI com o cliente)
+A descrição acima é a maneira mais rápida para criar uma conta de administrador (se você estiver em uma sessão de LMI com o cliente) <br>
 
 Abrir usuários e grupos locais: lusrmgr.msc
 ========================================================
