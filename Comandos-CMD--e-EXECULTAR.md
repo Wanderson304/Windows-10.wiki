@@ -62,6 +62,7 @@ nete user nomedaconta /add
 Criar nova conta
 net localgroup administradores teste /add   (Usar no execultar) 
 
+Abrir usuários e grupos locais: lusrmgr.msc <br>
 
 Ativar uma conta via  CMD
 net user Administrador /Active:yes
