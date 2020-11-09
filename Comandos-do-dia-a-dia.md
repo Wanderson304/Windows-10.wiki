@@ -1,6 +1,8 @@
 
 **Comandos do dia a dia**
 
+[Diversos comandos](https://canaltech.com.br/windows/Conheca-alguns-comandos-do-Prompt-do-Windows-que-lhe-ajudarao-muito/) <br>
+
 **Obs** <br>
 - [EX] - Digitar no Executar <br>
 - [CMD] - Digitar no CMD <br>
