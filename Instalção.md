@@ -12,26 +12,19 @@ https://answers.microsoft.com/en-us/windows/forum/windows_10-windows_install-win
 
 [Formatar HD usando Disck part II](https://answers.microsoft.com/pt-br/windows/forum/all/formatando-o-hd-pelo-cmd-na-instala%C3%A7%C3%A3o/625dee5c-c731-4cce-a4be-7820e154cd45) <br>
 
-Diferença MBR e GPT
-https://pplware.sapo.pt/gadgets/hardware/qual-a-diferena-entre-mbr-e-gpt/
+[Diferença MBR e GPT](https://pplware.sapo.pt/gadgets/hardware/qual-a-diferena-entre-mbr-e-gpt/)
 
-Converter MBR em GPT
-https://msdn.microsoft.com/pt-br/library/windows/hardware/dn938372(v=vs.85).aspx
+[Converter MBR em GPT](https://msdn.microsoft.com/pt-br/library/windows/hardware/dn938372(v=vs.85).aspx)
 
+[Converter MBR para GPT](https://www.dell.com/support/kbdoc/pt-br/000137854/como-converter-o-disco-r%C3%ADgido-de-mbr-para-gpt) <br>
 
-Instalção midia do Windows USB/DVD
-https://technet.microsoft.com/pt-br/magazine/hh536221.aspx
+[Instalção midia do Windows USB/DVD](https://technet.microsoft.com/pt-br/magazine/hh536221.aspx) <br>
 
-Instalação - Formatar HP 
-http://h30487.www3.hp.com/t5/Software-para-desktops/Nao-inicializa-o-CD-para-formatar/td-p/338128
+[Instalação - Formatar HP](http://h30487.www3.hp.com/t5/Software-para-desktops/Nao-inicializa-o-CD-para-formatar/td-p/338128) <br>
 
-COM MSATA
-http://h30487.www3.hp.com/t5/Dicas-dos-Experts-para-notebooks/Instalar-o-Windows-7-em-mSATA-N%C3%A3o-consegue-instalar-o/td-p/331072
+[COM MSATA](http://h30487.www3.hp.com/t5/Dicas-dos-Experts-para-notebooks/Instalar-o-Windows-7-em-mSATA-N%C3%A3o-consegue-instalar-o/td-p/331072) <br>
 
-Tornar Pen Drive Bootavel
-https://www.techtudo.com.br/dicas-e-tutoriais/2019/03/como-criar-um-pen-drive-bootavel-pelo-cmd.ghtml
-
-
+[Tornar Pen Drive Bootavel](https://www.techtudo.com.br/dicas-e-tutoriais/2019/03/como-criar-um-pen-drive-bootavel-pelo-cmd.ghtml) <br>
 
 **Inplace mundando a edição:** <br>
 
