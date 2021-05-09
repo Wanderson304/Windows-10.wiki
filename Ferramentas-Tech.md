@@ -59,4 +59,5 @@ https://www.microsoft.com/en-us/download/details.aspx?id=36852 <br>
 [Ultilitários do CMD e Ferramentas Technicas- sysinternals](https://docs.microsoft.com/pt-br/sysinternals/downloads/movefile) <br>
 
 [CPU Stress](https://www.youtube.com/watch?v=1MYH3dku9Ig) <br>
+[Speccy Portable](https://www.youtube.com/watch?v=SYfWfJl0voQ&t=324s) <br>
 
