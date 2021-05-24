@@ -8,6 +8,7 @@
 **Outros**
 
 [Cenários de implantação para Windows 10](https://wellingtonagapto.com.br/cenarios-de-implantacao-para-windows-10-2/?fbclid=IwAR19eKM_hUAhS3cUabPgEZtHvMO4kxpcggRiLm_TFRUd5F6BR2wgfApLdY0) <br>
+[Windows Autopilot](https://docs.microsoft.com/pt-br/mem/autopilot/windows-autopilot) <br>
 
 **Livros**
 
