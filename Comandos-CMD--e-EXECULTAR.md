@@ -10,6 +10,9 @@ Comandos CMD  e EXECULTAR
 
 **Outros**
 
+[50 comandos do Prompt de Comandos 01 - Comandos Básicos Gerais](https://www.youtube.com/watch?v=9JCEIq7svL4) <br>
+[50 comandos do Prompt de Comandos 02 - Gerenciamento de Arquivos e Pastas](https://www.youtube.com/watch?v=YB-Fp0oD45E) <br>
+[50 comandos do Prompt de Comandos 03 - Comandos de Rede](https://www.youtube.com/watch?v=smZXNJaZrbo) <br>
 [Lista de comandos via CMD e Terminal - Coletania de comandos](https://ss64.com/) <br>
 [100 comandos para você executar no Windows 10 que pouca gente conhece](https://canaltech.com.br/windows/100-comandos-para-voce-executar-no-windows-10-que-pouca-gente-conhece/) <br>
 
