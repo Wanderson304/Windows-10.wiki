@@ -64,3 +64,4 @@ https://www.microsoft.com/en-us/download/details.aspx?id=36852 <br>
 [Speccy Portable](https://www.youtube.com/watch?v=SYfWfJl0voQ&t=324s) <br>
 [HD Tune 2.55](https://bhtechinformatica.com.br/como-testar-hd/) - Teste de HD <br>
 
+[Como usar o Diskpart para excluir, limpar ou estender partições de disco](https://uniacademy.com.br/como-usar-o-diskpart-para-excluir-limpar-ou-estender-particoes-de-disco-2/) <br>
