@@ -65,3 +65,5 @@ https://www.microsoft.com/en-us/download/details.aspx?id=36852 <br>
 [HD Tune 2.55](https://bhtechinformatica.com.br/como-testar-hd/) - Teste de HD <br>
 
 [Como usar o Diskpart para excluir, limpar ou estender partições de disco](https://uniacademy.com.br/como-usar-o-diskpart-para-excluir-limpar-ou-estender-particoes-de-disco-2/) <br>
+
+[HD tune Pro](https://www.hdtune.com/download.html) - Analizar disco rigido)
