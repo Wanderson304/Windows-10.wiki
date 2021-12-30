@@ -16,6 +16,9 @@ https://www.microsoft.com/en-us/download/details.aspx?id=36852
 Endereço de servidores: <br>
 https://support.microsoft.com/pt-br/help/921471/windows-activation-or-validation-fails-with-error-code-0x8004fe33 <br>
 
+Criar e-mail sem seha [E-mail para cadastro] <br>
+https://yopmail.com/en/
+
 Ferramenta USB/DVD Tool <br>
 https://www.microsoft.com/en-us/download/details.aspx?id=56485 <br>
 
