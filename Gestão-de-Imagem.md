@@ -7,7 +7,7 @@
 [Sysprep - Como criar uma Imagem Universal do Windows 10 (parte2)](https://www.youtube.com/watch?v=VNxmc9QEq_0) <br>
 [Implantando wds na sua Empresa(Formatações de Pcs em Lote)](https://www.udemy.com/course/wds-na-sua-empresa-formatacoes-de-pcs-em-lote/?referralCode=29E7D2296A17076C6F4F&fbclid=IwAR3Rm9CIrNg79mZ_PgU-YVSCrYHV_jypGtO4yDeEMqfSEEauKAhdFIOgujM) <br>
 
-[Associado a | Windows Server - Servidor de IMagem](https://github.com/Wanderson304/Windows-Server/wiki/Servidor-de-Imagem) <br>
+**Associado a:** [Windows Server - Servidor de IMagem](https://github.com/Wanderson304/Windows-Server/wiki/Servidor-de-Imagem) <br>
 
 **Outros**
 
