@@ -3,7 +3,7 @@
 
 [Teste de CPU On-line](https://cpux.net/cpu-stress-test-online) <br>
 [Reset Windows Update Tool 11. 0.0.9](https://wureset.com/.../ins.../wureset11009_setup_winx64.exe) <br>
-[Sysinternals - Ultilitário de sistema](https://docs.microsoft.com/en-us/sysinternals/) <br>
+[**Sysinternals - Ultilitário de sistema**](https://docs.microsoft.com/en-us/sysinternals/) <br>
 
 [Dell SupportAssist ](https://www.dell.com/support/contents/br/pt/brbsdt1/article/product-support/self-support-knowledgebase/software-and-downloads/supportassist) - Ferramenta de manutenção Dell <br>
 
