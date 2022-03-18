@@ -3,7 +3,9 @@
 [Chaves Windows XP](http://chavesdowindows.blogspot.com/2013/02/serial-windows-xp-sp3-chave-do-windows.html#:~:text=94376%2D8HGKG%2DVRDRQ-,Serial%20Windows%20XP%20SP3%20%2D%20Chave%20do%20Windows%20XP%20SP3%20%2D%20Key,77D6F%2D94376%2D8HGKG%2DVRDRQ) <br>
  
 Chaves padrão <br>
-https://sites.google.com/site/chavedowindows/serial-de-ativacao-windows-10-todos
+
+[Chaves de ativação I](https://sites.google.com/site/chavedowindows/serial-de-ativacao-windows-10-todos) <br>
+[Chaves de ativação II](https://www.win10productkeys.com/) <br>
 
 Rearma o Windows  <br>
 Slmgr /cpky  <br>
