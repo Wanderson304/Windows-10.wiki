@@ -2,6 +2,8 @@
 
 [Windows desativa o adaptador de rede](https://www.youtube.com/watch?v=EkuWxtV6A3s) <br>
 [Solução de problemas avançada para problemas de TCP/IP ](https://docs.microsoft.com/pt-br/windows/client-management/troubleshoot-tcpip) <br>
+[Setar IP fix no Windows 10](https://br.atsit.in/archives/74536) <br>
+
 Redefinir configurações de redes.
 
 ipconfig /release   <br>
