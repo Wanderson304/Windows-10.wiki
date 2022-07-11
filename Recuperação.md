@@ -8,6 +8,8 @@
 
 [Como criar pontos de restauração diários no Windows 10](https://canaltech.com.br/windows/como-criar-pontos-de-restauracao-diarios-no-windows-10/) <br>
 
+[Powershell - Criar pontos de restauração](https://techexpert.tips/pt-br/powershell-pt-br/powershell-criar-pontos-de-restauracao/) <br>
+
 
 
 
