@@ -6,6 +6,8 @@
 
 [Tutorial reparar o Windows 10](https://answers.microsoft.com/pt-br/windows/forum/all/windows-10-reparar-inicialização/578e6061-6b7b-435e-8e72-1ee66abb28c5) <br>
 
+[Como criar pontos de restauração diários no Windows 10](https://canaltech.com.br/windows/como-criar-pontos-de-restauracao-diarios-no-windows-10/) <br>
+
 
 
 
