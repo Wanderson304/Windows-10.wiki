@@ -1,6 +1,7 @@
 **Windows Update**
 
 [Resolver erros de atualização do Windows 10](https://docs.microsoft.com/pt-br/windows/deployment/upgrade/resolve-windows-10-upgrade-errors)<br>
+[**Serviços do Windows Update**](https://answers.microsoft.com/pt-br/windows/forum/all/reativar-servi%C3%A7o-do-windows-update/e30fe53a-3775-4761-b47f-a9142999951c) <br>
 
 Alterar inicialização dos serviços do Windows Update para Automático<br>
 Executar os comandos abaixo via CMD <br>
