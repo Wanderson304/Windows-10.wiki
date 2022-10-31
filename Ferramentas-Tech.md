@@ -7,6 +7,7 @@
 [Instalação SSH](https://docs.microsoft.com/pt-br/windows-server/administration/openssh/openssh_install_firstuse) <br>
 [**[Tutorias de Infra Digital Ocean**]](https://www.digitalocean.com/community/tutorials) <br>
 [Dell SupportAssist ](https://www.dell.com/support/contents/br/pt/brbsdt1/article/product-support/self-support-knowledgebase/software-and-downloads/supportassist) - Ferramenta de manutenção Dell <br>
+[DiskCopy v1.0](https://www.facebook.com/photo/?fbid=440795428207243&set=gm.1094232287961133&idorvanity=253272812057089) - CLonagem de disco <br>
 
 Ferramentas Technicas
 Pacotes de linguagem e outros
