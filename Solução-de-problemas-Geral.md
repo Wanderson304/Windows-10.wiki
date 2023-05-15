@@ -68,3 +68,5 @@ Correções de noboot
 http://www.dell.com/support/article/us/en/19/SLN288966/EN
 
 [Biblioteca de Suporte de Dell](https://www.dell.com/support/contents/br/pt/brbsdt1/category/product-support/self-support-knowledgebase?~ck=mn) <br>
+
+[POrtas USB não funcionam - Windows 8 e superior](https://www.youtube.com/watch?v=WohbFFl8rR8) <br>
