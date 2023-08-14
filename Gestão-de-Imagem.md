@@ -13,3 +13,4 @@
 **Outros**
 
 [**AOMEI Image Deploy** ](https://dicasdeinfra.com.br/aomei-image-deploy-saiba-como-instalar-o-sistema-em-varios-computadores-de-uma-so-vez/?utm_source=facebook&utm_medium=post&utm_campaign=&fbclid=IwAR3-WOO1HBwbG1De83Ox-DB_FlBYml2QAYeZwrHPsUl89mws58Kst8Cpj4A) <br>
+[Windows AUTOMATICAMENTE](https://fd-class.com/combo/?utm_source=FaceAds&utm_medium=%5BCOMBO-PV-NEW-4%5D+-+VENDA+-+AD+REELS+LEGENDADO&utm_campaign=C1_REELS_LEGENDADO&utm_content=NEW-AD_REELS_LEGENDADO&Posicionamento=Facebook_Desktop_Feed&fbclid=IwAR1GIRDPPV6DJr7w_PR1Yvwn8cE0Zy7iuxCGYRSiunJWZffx3jVeX2gw5cQ#) - [[PenDrive Full]]<br>
