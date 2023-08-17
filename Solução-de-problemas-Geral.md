@@ -1,8 +1,9 @@
 **Solução de problemas**
 
 [Solucionar problemas de clientes do Windows 10 - Geral](https://docs.microsoft.com/pt-br/windows/client-management/windows-10-support-solutions)<br>
-
 [Solução de problemas avançada para erros de inicialização do Windows](https://docs.microsoft.com/pt-br/windows/client-management/troubleshoot-windows-startup) <br>
+[Como consertar o Windows travado ao reiniciar](https://recoverit.wondershare.com.br/computer-problems/windows-stuck-on-restarting.html) <br>
+[Windows 10 não sai da tela "Desligando"](https://answers.microsoft.com/pt-br/windows/forum/all/windows-10-n%C3%A3o-sai-da-tela-desligando/96e1c49d-3ef6-4e29-abb3-0b86c0bb5d1c) <br>
 
 Windows 10 - Tela Azul
 
