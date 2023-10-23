@@ -13,4 +13,4 @@
 **Outros**
 
 [**Ferramenta de Instalação Automática** ](https://fd-class.com/lucrando-auto/?utm_source=fb&utm_medium=Facebook_Desktop_Feed&utm_campaign=%5BLAF_ESC.1%5D+-+CBO&utm_content=C1_ESC&utm_term=DarkPost_Que_Tal_Formatar_Qualquer_PC&fbclid=IwAR0Yqo9RLACShblmeJYgSziCjsfFsdLDovF6yV4vHs5y933UWTgHhhZ-msU#) - [[PenDrive Full]]<br>
-[**AOMEI Image Deploy** ](https://www.ubackup.com/help/image-deploy.html) <br>
+[**AOMEI Image Deploy**](https://www.ubackup.com/help/image-deploy.html) <br>
