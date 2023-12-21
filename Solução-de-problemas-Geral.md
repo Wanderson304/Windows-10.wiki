@@ -6,6 +6,7 @@
 [Windows 10 não sai da tela "Desligando"](https://answers.microsoft.com/pt-br/windows/forum/all/windows-10-n%C3%A3o-sai-da-tela-desligando/96e1c49d-3ef6-4e29-abb3-0b86c0bb5d1c) <br>
 [WINDOWS 10 NÃO PASSA DA TELA UM MOMENTO (RESOLVIDO)](https://www.youtube.com/watch?v=aJ3syzW8kUk) <br>
 [Tela de Reinicialização do Windows 10/11 demorando muito.](https://answers.microsoft.com/pt-br/windows/forum/all/tela-de-reinicializa%C3%A7%C3%A3o-do-windows-1011/a3d55fc2-ce6d-48c2-9b19-2b1953eacf6d) - [[ TOP ]] <br>
+[Erro Windows com Dual Boot](https://www.google.com/search?q=windows+10+dois+volumes&rlz=1C1CHZN_pt-BRBR1066BR1066&oq=windows+10+dois+volumes&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIICAEQABgWGB4yCAgCEAAYFhgeMggIAxAAGBYYHjIICAQQABgWGB7SAQg0MTQzajFqN6gCALACAA&sourceid=chrome&ie=UTF-8#) - [[ TOP ]] <br>
 
 Windows 10 - Tela Azul
 
