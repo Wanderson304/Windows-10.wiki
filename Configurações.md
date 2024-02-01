@@ -1,6 +1,7 @@
 
 **Configurações**
 
+[Definir tela principal quando estamos usando duas tela](https://community.acer.com/pt/kb/articles/11471-windows-10-como-escolher-a-tela-principal-ao-configurar-dois-monitores) <br>
 
 [windowsafg](https://www.windowsafg.com/index.html) - Ferramenta para gerar scripts de instalação e configurações <br>
 
