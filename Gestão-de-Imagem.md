@@ -2,6 +2,7 @@
 **Gestão de Imagem**
 
 [Doc Windows Configuration Designer](https://learn.microsoft.com/en-us/windows/configuration/wcd/wcd) - [[Muito importante]] <br>
+[Doc Windows Configuration Designer Tutorial](https://learn.microsoft.com/en-us/windows/configuration/provisioning-packages/provisioning-install-icd) <br>
 
 Associado a [Servidor de Imagem](https://github.com/Wanderson304/Windows-Server/wiki/Servidor-de-Imagem) <br>
 
