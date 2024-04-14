@@ -1,6 +1,8 @@
 
 **Gestão de Imagem**
 
+[Doc Windows Configuration Designer](https://learn.microsoft.com/en-us/windows/configuration/wcd/wcd) - [[Muito importante]] <br>
+
 Associado a [Servidor de Imagem](https://github.com/Wanderson304/Windows-Server/wiki/Servidor-de-Imagem) <br>
 
 [Gerenciar imagens do sistema operacional com o Configuration Manager](https://docs.microsoft.com/pt-br/mem/configmgr/osd/get-started/manage-operating-system-images) <br>
