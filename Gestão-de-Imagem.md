@@ -6,11 +6,11 @@
 
 Associado a [Servidor de Imagem](https://github.com/Wanderson304/Windows-Server/wiki/Servidor-de-Imagem) <br>
 
+[Windows ICD - Configuração e personalização de imagem do Windows 10](https://www.youtube.com/watch?v=2Vo_cFOhE3Q) <br>
 [Windows Configuration Designer: Downloading and installing](https://www.youtube.com/watch?v=cSa12YaNMbU&list=PLVncjTDMNQ4SAh9zjdreUBYSzSf7L5IX2) <br>
-
 [Criando instalando imagem personalizada do Windows 10 com WDS](https://www.youtube.com/watch?v=mendErg2rs0) <br>
 [Gerenciar imagens do sistema operacional com o Configuration Manager](https://docs.microsoft.com/pt-br/mem/configmgr/osd/get-started/manage-operating-system-images) <br>
-[Windows ICD - Configuração e personalização de imagem do Windows 10](https://www.youtube.com/watch?v=2Vo_cFOhE3Q) <br>
+
 [Sysprep - Como criar uma Imagem Universal do Windows 10 (parte1)](https://www.youtube.com/watch?v=Mg6eY876u8w) <br>
 [Sysprep - Como criar uma Imagem Universal do Windows 10 (parte2)](https://www.youtube.com/watch?v=VNxmc9QEq_0) <br>
 [Implantando wds na sua Empresa (Formatações de Pcs em Lote)](https://www.udemy.com/course/wds-na-sua-empresa-formatacoes-de-pcs-em-lote/?referralCode=29E7D2296A17076C6F4F&fbclid=IwAR3Rm9CIrNg79mZ_PgU-YVSCrYHV_jypGtO4yDeEMqfSEEauKAhdFIOgujM) <br>
