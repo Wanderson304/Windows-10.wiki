@@ -14,7 +14,7 @@
 Crie um arquivo chamado instal-programs.bat e cole script abaixo<br>
 Após isso você terá ums scritp de instalação usando WinGet <br>
 
-echo ============= script termina aqui aqui ============  
+echo ============= script termina aqui ============  
 
 @echo off <br>
 winget source update <br>
@@ -43,7 +43,7 @@ net user administrador /active:no <br>
 winget upgrade --all --silent <br>
 Pause <br>
 
-echo ============= script termina aqui aqui ============ 
+echo ============= script termina aqui ============ 
 
 Obs: Você pode criar um script para cada perfil de usuário <br.
 
