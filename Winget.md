@@ -31,7 +31,7 @@ winget install -e --id NickeManarin.ScreenToGif <br>
 rem winget install -e --id TeamViewer.TeamViewer.Host <br>
 REM winget install -e --id Fortinet.FortiClientVPN <br>
 winget upgrade --all --force --accept-source-agreements --accept-package-agreements --silent <br>
-net user infra [rr@12745](mailto:rr@12745) /add <br>
+net user infra [[rr@12745]](mailto:rr@12745) /add <br>
 net localgroup Administradores infra /add
 net user infra /active:yes <br>
 net user infra /PasswordChg:Yes <br> 
