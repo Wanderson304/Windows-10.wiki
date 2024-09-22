@@ -4,6 +4,8 @@
 
 [Doc Instalação automatizada com [[winget]]](https://learn.microsoft.com/pt-br/windows/package-manager/winget/) <br>
 
+Associado a [CMD-Prompt-de-Comando](https://github.com/Wanderson304/CMD-Prompt-de-Comando/wiki/1-Forma%C3%A7%C3%A3o) <br>
+
 [Winget - Instalador de aplicativo do Windows](https://www.youtube.com/watch?v=lnq7JXYzTF0) <br>
 [SEGREDO: Como ATUALIZAR Seus Programas Pelo CMD Com Comando WINGET no Windows 10/11 (Atualizado)](https://www.youtube.com/watch?v=NMiMg9nJx48) <br>
 [Use WINGET and SCRIPTS to install programs on your Windows PC 2023](https://www.youtube.com/watch?v=gfmXpkV-8kE) <br>
