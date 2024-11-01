@@ -3,7 +3,8 @@
 **Gerenciador de pacote winget de instalação autonoma**
 
 [Doc Instalação automatizada com [[winget]]](https://learn.microsoft.com/pt-br/windows/package-manager/winget/) <br>
-[Site Oficia](https://winget.run/) <br>
+[Site Oficial](https://winget.run/) <br>
+[Github Oficial](https://github.com/winget-run) <br>
 
 Associado a [CMD-Prompt-de-Comando](https://github.com/Wanderson304/CMD-Prompt-de-Comando/wiki/1-Forma%C3%A7%C3%A3o) <br>
 Associado a [Instalação de Softwares](https://github.com/Wanderson304/Windows-10/wiki/Instala%C3%A7%C3%A3o-de-Software) <br>
