@@ -22,7 +22,7 @@ Associado a [Servidor de Imagem](https://github.com/Wanderson304/Windows-Server/
 
 [WinToHDD](https://www.easyuefi.com/wintohdd/index.html) <BR>
 [**Ferramenta de Instalação Automática** ](https://fd-class.com/lucrando-auto/?utm_source=fb&utm_medium=Facebook_Desktop_Feed&utm_campaign=%5BLAF_ESC.1%5D+-+CBO&utm_content=C1_ESC&utm_term=DarkPost_Que_Tal_Formatar_Qualquer_PC&fbclid=IwAR0Yqo9RLACShblmeJYgSziCjsfFsdLDovF6yV4vHs5y933UWTgHhhZ-msU#) - [[PenDrive Full]] - [[TOP]]<br>
-[Formatação de PC USADA pela MICROSOFT DELL e LENOVO já INSTALA TUDO no AUTO](https://www.youtube.com/watch?v=e6neeUW-XT4) [[PenDrive Full]] - [[TOP]]<br>
+[Formatação de PC USADA pela MICROSOFT DELL e LENOVO já INSTALA TUDO no AUTO](https://www.youtube.com/watch?v=e6neeUW-XT4) - [[PenDrive Full]] - [[TOP]]<br>
 [**AOMEI Image Deploy**](https://www.ubackup.com/help/image-deploy.html) <br>
 [COMO Criar Uma ISO Personalizada do Windows 10 22H2 | Windows 11 23H2 COM PROGRAMAS E DRIVERS](https://www.youtube.com/watch?v=ESvAX-U56u4) <br>
 []() <br>
