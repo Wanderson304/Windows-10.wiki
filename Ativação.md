@@ -2,12 +2,12 @@
 
 [Chaves Windows XP](http://chavesdowindows.blogspot.com/2013/02/serial-windows-xp-sp3-chave-do-windows.html#:~:text=94376%2D8HGKG%2DVRDRQ-,Serial%20Windows%20XP%20SP3%20%2D%20Chave%20do%20Windows%20XP%20SP3%20%2D%20Key,77D6F%2D94376%2D8HGKG%2DVRDRQ) <br>
 [GVG Mall](https://br.gvgmall.com/key/202110091322117436.html?gad_source=1&gclid=Cj0KCQiAire5BhCNARIsAM53K1idmjfzmtemmJMtV7YzNCXneWiA0YZn6EnG12CEfm2-l1auGsLuKw4aAmMqEALw_wcB) - [[Chaves Baratas de Ativação]]<br>
-[Chaves de ativação](https://gist.github.com/jerodg/502bd80a715347662e79af526c98f187) - [[TOP]] <br>
  
 Chaves padrão <br>
 
 [Chaves de ativação I](https://sites.google.com/site/chavedowindows/serial-de-ativacao-windows-10-todos) <br>
 [Chaves de ativação II](https://www.win10productkeys.com/) <br>
+[Chaves de ativação II](https://gist.github.com/jerodg/502bd80a715347662e79af526c98f187) - [[TOP]] - Funciona <br>
 
 Rearma o Windows  <br>
 Slmgr /cpky  <br>
