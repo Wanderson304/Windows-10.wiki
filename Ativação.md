@@ -7,7 +7,7 @@ Chaves padrão <br>
 
 [Chaves de ativação I](https://sites.google.com/site/chavedowindows/serial-de-ativacao-windows-10-todos) <br>
 [Chaves de ativação II](https://www.win10productkeys.com/) <br>
-[Chaves de ativação II](https://gist.github.com/jerodg/502bd80a715347662e79af526c98f187) - [[TOP]] - Funciona <br>
+[Chaves de ativação II](https://gist.github.com/jerodg/502bd80a715347662e79af526c98f187) - [[TOP]] - Funciona para Server e Client <br>
 
 Rearma o Windows  <br>
 Slmgr /cpky  <br>
