@@ -9,7 +9,8 @@ Associado a [Intune](https://github.com/Wanderson304/GST-Microsoft-Intune/wiki/1
 
 [Introducing my Defender for Endpoint, from Zero to Hero course](https://www.youtube.com/watch?v=UfpQq0BHAjw&list=PLDTbtJp4CB49v5lXMGbYbAA6tjf3RvwFI) <br>
 [Microsoft Defender for Endpoint](https://www.youtube.com/playlist?list=PL2QcdSWyXri0-Qb-B_XqMbNpvq_MdRnl6) <br>
-
+[Microsoft Defender for Endpoint Como criar nosso Assessment?](https://www.youtube.com/watch?v=ipfP0g71tKw) <br>
+[O que é o Microsoft Defender for Endpoint?](https://www.youtube.com/watch?v=9fyJD7p6Qes) <br>
 
 
 
