@@ -75,6 +75,6 @@ https://www.microsoft.com/en-us/download/details.aspx?id=36852 <br>
 [HD Tune 2.55](https://bhtechinformatica.com.br/como-testar-hd/) - Teste de HD <br>
 
 [Como usar o Diskpart para excluir, limpar ou estender partições de disco](https://uniacademy.com.br/como-usar-o-diskpart-para-excluir-limpar-ou-estender-particoes-de-disco-2/) <br>
-
-[HD tune Pro](https://www.hdtune.com/download.html) - Analizar disco rigido)
+ 
+[HD tune Pro](https://www.hdtune.com/download.html) - Analizar disco rigido) <br>
 [AUTOFORMATT-WIN](https://www.instagram.com/fdclass_infotech/?hl=pt-br) [site de compra](https://fd-class.com/autoformattwin-new/?utm_source=InstaInfoTechEduca&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAc3J0YwZhcHBfaWQMMjU2MjgxMDQwNTU4AAGnfW3B-GV7lnvY7WCeL6toyiZFaoLnFgbq21DncWp54xbH0JoiLemxP0ZR6rs_aem_j3E3A8odcDtE0pkdhTH4eA) - Pendrive com imagem do Win dows Prontas para Instalação [[COMPRAR]] <br>
