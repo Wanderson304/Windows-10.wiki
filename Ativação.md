@@ -2,6 +2,7 @@
 
 [Chaves Windows XP](http://chavesdowindows.blogspot.com/2013/02/serial-windows-xp-sp3-chave-do-windows.html#:~:text=94376%2D8HGKG%2DVRDRQ-,Serial%20Windows%20XP%20SP3%20%2D%20Chave%20do%20Windows%20XP%20SP3%20%2D%20Key,77D6F%2D94376%2D8HGKG%2DVRDRQ) <br>
 [GVG Mall](https://br.gvgmall.com/key/202110091322117436.html?gad_source=1&gclid=Cj0KCQiAire5BhCNARIsAM53K1idmjfzmtemmJMtV7YzNCXneWiA0YZn6EnG12CEfm2-l1auGsLuKw4aAmMqEALw_wcB) - [[Chaves Baratas de Ativação]]<br>
+[Prime licencas digital](https://primelicencasdigital.com/) - Compra de chaves de ativação - [[BASE]] <br>
  
 Chaves padrão <br>
 
