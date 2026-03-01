@@ -8,6 +8,11 @@ Associado a [Automatização com PowweShell](https://github.com/Wanderson304/Pow
 [Como criar pontos de restauração diários no Windows 10](https://canaltech.com.br/windows/como-criar-pontos-de-restauracao-diarios-no-windows-10/) <br>
 [**Powershell - Criar pontos de restauração**](https://techexpert.tips/pt-br/powershell-pt-br/powershell-criar-pontos-de-restauracao/) - [[ TOP ]] <br>
 
+**teclas de atalho**
+
+Alt + F10 (deligar e ligar pressionando essas teclas ele exibe a tela de recução) <br>
+Desligar o Windows 3 vezes consecutivas, sem a bateria, removendo o carregador e puxando o cabo de força a cada vez <br>
+
 
 
 
