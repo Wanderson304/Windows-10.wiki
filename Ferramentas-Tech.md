@@ -78,3 +78,9 @@ https://www.microsoft.com/en-us/download/details.aspx?id=36852 <br>
  
 [HD tune Pro](https://www.hdtune.com/download.html) - Analizar disco rigido) <br>
 [AUTOFORMATT-WIN](https://www.instagram.com/fdclass_infotech/?hl=pt-br) [site de compra](https://fd-class.com/autoformattwin-new/?utm_source=InstaInfoTechEduca&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAc3J0YwZhcHBfaWQMMjU2MjgxMDQwNTU4AAGnfW3B-GV7lnvY7WCeL6toyiZFaoLnFgbq21DncWp54xbH0JoiLemxP0ZR6rs_aem_j3E3A8odcDtE0pkdhTH4eA) - Pendrive com imagem do Win dows Prontas para Instalação -[[COMPrado está na pasta do Windows 10]] <br>
+
+**Hiren’s BootCD PE x64**
+
+[Hiren's BootCD PE - Todo TÉCNICO TI precisa dessa ferramenta](https://www.youtube.com/watch?v=P8vp0r1EeSc) <br>
+[Pendrive HIRENS BOOT - O Programa MAIS USADO pelos TÉCNICOS de INFORMÁTICA [PASSO A PASSO]](https://www.youtube.com/watch?v=iS0V9o-bLqA) <br>
+[Como Fazer Diagnóstico Completo no PC com Hiren’s Boot com apenas um PENDRIVE !](https://www.youtube.com/watch?v=BIFukGtEz48) <br>
